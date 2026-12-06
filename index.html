@@ -5746,6 +5746,11 @@ const EX_TYPE_GROUP = {
   idiom_word_choice: 'wordbank2',
 };
 
+function getExamTestGroup(it) {
+  if (it.type === 'common_hanja_choice' && it.self_check && !it.choices?.length) return 'selfcheck';
+  return EX_TYPE_GROUP[it.type] || 'selfcheck';
+}
+
 // 급수별 111~124회 pdftotext 원문 대조로 추출한 구간별 지시문.
 // 1~9번은 하나의 지시문이 아니라 실제로는 3개(1~5, 6~7, 8~9)로 나뉜다.
 // 41~50/68~70/71~73/74~75/76~80/96~100번은 111~120회와 121~124회의 문구가 다르다
@@ -6435,7 +6440,7 @@ function examTestSelfCheckContent(it) {
 // 오답 팝업에서 문제 원문을 다시 보여줄 때 쓰는 읽기 전용 스냅샷 - 시험 화면의 examTest*Content()를
 // 그대로 쓰면 선택/입력 버튼이 살아있어 실수로 다시 누르면 채점 결과가 바뀔 위험이 있어 분리했다.
 function examTestReviewSnapshotHtml(it) {
-  const group = EX_TYPE_GROUP[it.type] || 'selfcheck';
+  const group = getExamTestGroup(it);
   if (group === 'choice' || group === 'wordbank') {
     const qText = exQuestionText(it) || it.hint || it.question || '';
     const choices = it.choices || [];
@@ -6491,7 +6496,7 @@ function renderExamTestQuiz() {
   const box = document.getElementById('ex-quiz-inner');
   const it = EX.items[EX.idx];
   if (!it) { box.innerHTML = '<div style="flex:1;display:flex;align-items:center;justify-content:center;">데이터가 없습니다.</div>'; return; }
-  const group = EX_TYPE_GROUP[it.type] || 'selfcheck';
+  const group = getExamTestGroup(it);
   const instruction = getExamTestInstruction(it, EX.round);
   const header = `
     <div class="study-header"><div class="badge">${EX.level} 제${EX.round}회 <span>+</span></div><button onclick="examTestAskExit()" style="background:#F0F0F0;border:none;color:#666;font-size:13px;font-weight:700;border-radius:10px;padding:6px 12px;cursor:pointer;">나가기</button></div>
@@ -6555,7 +6560,7 @@ function _examTestKeyHandler(e) {
   if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
   const it = EX.items[EX.idx];
   if (!it) return;
-  const group = EX_TYPE_GROUP[it.type] || 'selfcheck';
+  const group = getExamTestGroup(it);
   if (group === 'choice' || group === 'wordbank') {
     const max = (it.choices || []).length;
     const n = Number(e.key);
@@ -6630,7 +6635,7 @@ function closeExamTestPopup(e) {
 function isExamTestItemSolved(it) {
   const rec = getExamTestAnswer(it.no);
   if (!rec) return false;
-  const group = EX_TYPE_GROUP[it.type] || 'selfcheck';
+  const group = getExamTestGroup(it);
   if (group === 'selfcheck') return rec.selfCheckResult === 'correct' || rec.selfCheckResult === 'wrong';
   return true;
 }
@@ -6799,7 +6804,7 @@ function computeExamTestResult() {
   let autoTotal = 0, autoCorrect = 0, selfTotal = 0, selfCorrect = 0;
   const items = [];
   EX.items.forEach(it => {
-    const group = EX_TYPE_GROUP[it.type] || 'selfcheck';
+    const group = getExamTestGroup(it);
     const rec = getExamTestAnswer(it.no);
     let status;
     if (group === 'selfcheck') {
@@ -6834,7 +6839,7 @@ function reviewExamTestNo(no) {
 function showAnswerReviewPopup(no) {
   const it = EX.items.find(x => x.no === no);
   const rec = getExamTestAnswer(no);
-  const group = EX_TYPE_GROUP[it.type] || 'selfcheck';
+  const group = getExamTestGroup(it);
   const isCorrect = group === 'selfcheck' ? !!(rec && rec.selfCheckResult === 'correct') : !!(rec && rec.isCorrect);
   let myAnswer = '(선택 안 함)';
   let correctAnswer = it.answer;

@@ -10470,52 +10470,62 @@
         {
           "no": 31,
           "type": "huneum",
-          "hanja": "渴"
+          "hanja": "渴",
+          "answer": "목마를 갈"
         },
         {
           "no": 32,
           "type": "huneum",
-          "hanja": "皆"
+          "hanja": "皆",
+          "answer": "다 개"
         },
         {
           "no": 33,
           "type": "huneum",
-          "hanja": "穀"
+          "hanja": "穀",
+          "answer": "곡식 곡"
         },
         {
           "no": 34,
           "type": "huneum",
-          "hanja": "費"
+          "hanja": "費",
+          "answer": "쓸 비"
         },
         {
           "no": 35,
           "type": "huneum",
-          "hanja": "浪"
+          "hanja": "浪",
+          "answer": "물결 랑"
         },
         {
           "no": 36,
           "type": "huneum",
-          "hanja": "麥"
+          "hanja": "麥",
+          "answer": "보리 맥"
         },
         {
           "no": 37,
           "type": "huneum",
-          "hanja": "泣"
+          "hanja": "泣",
+          "answer": "울 읍"
         },
         {
           "no": 38,
           "type": "huneum",
-          "hanja": "胸"
+          "hanja": "胸",
+          "answer": "가슴 흉"
         },
         {
           "no": 39,
           "type": "huneum",
-          "hanja": "包"
+          "hanja": "包",
+          "answer": "쌀 포"
         },
         {
           "no": 40,
           "type": "huneum",
-          "hanja": "從"
+          "hanja": "從",
+          "answer": "좇을 종"
         }
       ],
       "bookfind": [
@@ -10534,7 +10544,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "菜"
         },
         {
           "no": 42,
@@ -10551,7 +10562,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "丑"
         },
         {
           "no": 43,
@@ -10568,7 +10580,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "昔"
         },
         {
           "no": 44,
@@ -10585,7 +10598,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "努"
         },
         {
           "no": 45,
@@ -10602,7 +10616,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "居"
         },
         {
           "no": 46,
@@ -10619,7 +10634,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "凡"
         },
         {
           "no": 47,
@@ -10636,7 +10652,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "局"
         },
         {
           "no": 48,
@@ -10653,7 +10670,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "烏"
         },
         {
           "no": 49,
@@ -10670,7 +10688,8 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "總"
         },
         {
           "no": 50,
@@ -10687,94 +10706,112 @@
             "丑",
             "局",
             "昔"
-          ]
+          ],
+          "answer": "積"
         }
       ],
       "reading1": [
         {
           "no": 51,
           "type": "reading",
-          "hanja": "哀歡"
+          "hanja": "哀歡",
+          "answer": "애환"
         },
         {
           "no": 52,
           "type": "reading",
-          "hanja": "必須"
+          "hanja": "必須",
+          "answer": "필수"
         },
         {
           "no": 53,
           "type": "reading",
-          "hanja": "現象"
+          "hanja": "現象",
+          "answer": "현상"
         },
         {
           "no": 54,
           "type": "reading",
-          "hanja": "改悟"
+          "hanja": "改悟",
+          "answer": "개오"
         },
         {
           "no": 55,
           "type": "reading",
-          "hanja": "云爲"
+          "hanja": "云爲",
+          "answer": "운위"
         },
         {
           "no": 56,
           "type": "reading",
-          "hanja": "已往"
+          "hanja": "已往",
+          "answer": "이왕"
         },
         {
           "no": 57,
           "type": "reading",
-          "hanja": "吹入"
+          "hanja": "吹入",
+          "answer": "취입"
         },
         {
           "no": 58,
           "type": "reading",
-          "hanja": "短篇"
+          "hanja": "短篇",
+          "answer": "단편"
         },
         {
           "no": 59,
           "type": "reading",
-          "hanja": "間或"
+          "hanja": "間或",
+          "answer": "간혹"
         },
         {
           "no": 60,
           "type": "reading",
-          "hanja": "衣類"
+          "hanja": "衣類",
+          "answer": "의류"
         },
         {
           "no": 61,
           "type": "reading",
-          "hanja": "倍加"
+          "hanja": "倍加",
+          "answer": "배가"
         },
         {
           "no": 62,
           "type": "reading",
-          "hanja": "背景"
+          "hanja": "背景",
+          "answer": "배경"
         },
         {
           "no": 63,
           "type": "reading",
-          "hanja": "傷害"
+          "hanja": "傷害",
+          "answer": "상해"
         },
         {
           "no": 64,
           "type": "reading",
-          "hanja": "迎接"
+          "hanja": "迎接",
+          "answer": "영접"
         },
         {
           "no": 65,
           "type": "reading",
-          "hanja": "仁慈"
+          "hanja": "仁慈",
+          "answer": "인자"
         },
         {
           "no": 66,
           "type": "reading",
-          "hanja": "大暑"
+          "hanja": "大暑",
+          "answer": "대서"
         },
         {
           "no": 67,
           "type": "reading",
-          "hanja": "鄕愁"
+          "hanja": "鄕愁",
+          "answer": "향수"
         }
       ],
       "common1": [
@@ -10785,7 +10822,8 @@
           "pattern2": "車○",
           "meaning1": "책이나 문서를 넣어 두는 방이나 상자.",
           "meaning2": "자동차, 기차, 전차 따위의 차량을 넣어 두는 곳.",
-          "self_check": true
+          "self_check": true,
+          "answer": "庫"
         },
         {
           "no": 69,
@@ -10794,7 +10832,8 @@
           "pattern2": "○場",
           "meaning1": "풀을 뜯기며 가축을 치는 아이.",
           "meaning2": "일정한 시설을 갖추어 소나 말, 양 따위를 놓아 기르는 곳.",
-          "self_check": true
+          "self_check": true,
+          "answer": "牧"
         },
         {
           "no": 70,
@@ -10803,7 +10842,8 @@
           "pattern2": "○格",
           "meaning1": "높은 가격.",
           "meaning2": "물건이 지니고 있는 가치를 돈으로 나타낸 것.",
-          "self_check": true
+          "self_check": true,
+          "answer": "價"
         }
       ],
       "common2": [
@@ -10819,7 +10859,8 @@
             "曾",
             "崇",
             "猶"
-          ]
+          ],
+          "answer": "崇"
         },
         {
           "no": 72,
@@ -10833,7 +10874,8 @@
             "曾",
             "崇",
             "猶"
-          ]
+          ],
+          "answer": "職"
         },
         {
           "no": 73,
@@ -10847,7 +10889,8 @@
             "曾",
             "崇",
             "猶"
-          ]
+          ],
+          "answer": "破"
         }
       ],
       "fix_hanja": [
@@ -10855,13 +10898,19 @@
           "no": 74,
           "type": "fix_hanja",
           "sentence": "밀가루에 달걀과 牛油를 혼합하여 반죽을 했다.",
-          "self_check": true
+          "self_check": true,
+          "answer": "油→乳",
+          "wrong_hanja": "油",
+          "correct_hanja": "乳"
         },
         {
           "no": 75,
           "type": "fix_hanja",
           "sentence": "疲坤이 몰려와 앉아 있을 수가 없었다.",
-          "self_check": true
+          "self_check": true,
+          "answer": "坤→困",
+          "wrong_hanja": "坤",
+          "correct_hanja": "困"
         }
       ],
       "word_to_hanja": [
@@ -10870,35 +10919,40 @@
           "type": "word_to_hanja",
           "sentence": "그는 마을에서 [ 유일 ]하게 나와 동갑내기였다.",
           "keyword": "유일",
-          "self_check": true
+          "self_check": true,
+          "answer": "唯一"
         },
         {
           "no": 77,
           "type": "word_to_hanja",
           "sentence": "규칙적인 생활은 [ 건강 ]에 좋다.",
           "keyword": "건강",
-          "self_check": true
+          "self_check": true,
+          "answer": "健康"
         },
         {
           "no": 78,
           "type": "word_to_hanja",
           "sentence": "이번에 우리 회사 영업부에서 [ 사원 ]을 모 집한다.",
           "keyword": "사원",
-          "self_check": true
+          "self_check": true,
+          "answer": "社員"
         },
         {
           "no": 79,
           "type": "word_to_hanja",
           "sentence": "그는 성격이 [ 유순 ]해서 친해지기 쉽다.",
           "keyword": "유순",
-          "self_check": true
+          "self_check": true,
+          "answer": "柔順"
         },
         {
           "no": 80,
           "type": "word_to_hanja",
           "sentence": "[ 우주 ]는 광대하고 무궁한 공간이다.",
           "keyword": "우주",
-          "self_check": true
+          "self_check": true,
+          "answer": "宇宙"
         }
       ],
       "reading2": [
@@ -10906,91 +10960,106 @@
           "no": 81,
           "type": "reading_in_sentence",
           "sentence": "신라는 고구려와 백제를 이기기 위해 당나 라와 [ 同盟 ]을 맺었다.",
-          "hanja": "同盟"
+          "hanja": "同盟",
+          "answer": "동맹"
         },
         {
           "no": 82,
           "type": "reading_in_sentence",
           "sentence": "그는 [ 遵法 ]정신이 투철해서 항상 법을 준 수한다.",
-          "hanja": "遵法"
+          "hanja": "遵法",
+          "answer": "준법"
         },
         {
           "no": 83,
           "type": "reading_in_sentence",
           "sentence": "아버지께서는 회사에서 중대한 [ 役割 ]을 맡고 계신다.",
-          "hanja": "役割"
+          "hanja": "役割",
+          "answer": "역할"
         },
         {
           "no": 84,
           "type": "reading_in_sentence",
           "sentence": "그는 [ 普遍 ]적인 가치를 내세우며 자신의 주장을 강조했다.",
-          "hanja": "普遍"
+          "hanja": "普遍",
+          "answer": "보편"
         },
         {
           "no": 85,
           "type": "reading_in_sentence",
           "sentence": "시중에는 식물에 대한 [ 圖鑑 ]이 여럿 나와 있었다.",
-          "hanja": "圖鑑"
+          "hanja": "圖鑑",
+          "answer": "도감"
         },
         {
           "no": 86,
           "type": "reading_in_sentence",
           "sentence": "우리는 학생회장에게 [ 信賴 ]와 지지를 보 내고 있다.",
-          "hanja": "信賴"
+          "hanja": "信賴",
+          "answer": "신뢰"
         },
         {
           "no": 87,
           "type": "reading_in_sentence",
           "sentence": "어릴 적 나는 명절이 되면 [ 伯父 ]님 댁에 들러 정겨운 시간을 보냈다.",
-          "hanja": "伯父"
+          "hanja": "伯父",
+          "answer": "백부"
         },
         {
           "no": 88,
           "type": "reading_in_sentence",
           "sentence": "오늘 체육대회는 온통 [ 緊張 ]과 흥분의 도 가니였다.",
-          "hanja": "緊張"
+          "hanja": "緊張",
+          "answer": "긴장"
         },
         {
           "no": 89,
           "type": "reading_in_sentence",
           "sentence": "섬유 산업은 우리나라 경제 성장의 [ 根幹 ] 이 되었다.",
-          "hanja": "根幹"
+          "hanja": "根幹",
+          "answer": "근간"
         },
         {
           "no": 90,
           "type": "reading_in_sentence",
           "sentence": "그 나라에서는 다양한 [ 鑛物 ]이 채굴되고 있다.",
-          "hanja": "鑛物"
+          "hanja": "鑛物",
+          "answer": "광물"
         },
         {
           "no": 91,
           "type": "reading_in_sentence",
           "sentence": "남의 물건을 [ 許諾 ]도 받지 않고 사용하면 안 된다.",
-          "hanja": "許諾"
+          "hanja": "許諾",
+          "answer": "허락"
         },
         {
           "no": 92,
           "type": "reading_in_sentence",
           "sentence": "자동차의 동력 전달 [ 機構 ]는 대단히 복잡 하다.",
-          "hanja": "機構"
+          "hanja": "機構",
+          "answer": "기구"
         },
         {
           "no": 93,
           "type": "reading_in_sentence",
           "sentence": "이곳은 [ 開港 ] 이후에 이양선이 자주 출몰 했던 곳이다.",
-          "hanja": "開港"
+          "hanja": "開港",
+          "answer": "개항"
         },
         {
           "no": 94,
           "type": "reading_in_sentence",
           "sentence": "나는 친구의 무리한 부탁을 [ 拒絕 ] 했다.",
-          "hanja": "拒絕"
+          "hanja": "拒絕",
+          "answer": "거절"
         },
         {
           "no": 95,
           "type": "reading_in_sentence",
           "sentence": "백화점에서는 하자가 있는 물건에 대해서는 [ 補償 ]을 해 주기로 했다.",
-          "hanja": "補償"
+          "hanja": "補償",
+          "answer": "보상"
         }
       ],
       "idiom": [
@@ -11000,7 +11069,8 @@
           "pattern": "○ 鼻 三 ○                     (   ,   )",
           "reading_kr": "오비삼척",
           "explanation": "내 코가 석 자라는 뜻으로, 자기 사정이 급하여 남을 돌볼 겨를이 없음을 이르 는 말.",
-          "self_check": true
+          "self_check": true,
+          "answer": "吾 , 尺"
         },
         {
           "no": 97,
@@ -11008,7 +11078,8 @@
           "pattern": "○ 田 ○ 水                     (   ,   )",
           "reading_kr": "아전인수",
           "explanation": "자기 논에 물 대기라는 뜻으로, 자기에게만 이롭게 되도록 생각하거나 행동 함을 이르는 말.",
-          "self_check": true
+          "self_check": true,
+          "answer": "我 , 引"
         },
         {
           "no": 98,
@@ -11016,7 +11087,8 @@
           "pattern": "一 刀 ○ ○                     (   ,   )",
           "reading_kr": "일도양단",
           "explanation": "칼로 무엇을 대번에 쳐서 두 도 막을 냄.",
-          "self_check": true
+          "self_check": true,
+          "answer": "兩 , 斷"
         },
         {
           "no": 99,
@@ -11024,7 +11096,8 @@
           "pattern": "利 ○ ○ 生                     (   ,   )",
           "reading_kr": "이용후생",
           "explanation": "기구를 편리하게 쓰고 먹을 것 과 입을 것을 넉넉하게 하여, 국민의 생활을 나아지게 함.",
-          "self_check": true
+          "self_check": true,
+          "answer": "用 , 厚"
         },
         {
           "no": 100,
@@ -11032,7 +11105,8 @@
           "pattern": "金 ○ ○ 葉                    (   ,   )",
           "reading_kr": "금지옥엽",
           "explanation": "금으로 된 가지와 옥으로 된 잎 이라는 뜻으로, 임금의 가족을 높여 이르는 말. 또는 귀한 자손을 이르는 말.",
-          "self_check": true
+          "self_check": true,
+          "answer": "枝 , 玉"
         }
       ]
     },
