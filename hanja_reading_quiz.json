@@ -1304,6 +1304,180 @@
         "hanja": "劍術",
         "reading": "검술"
       }
+    ],
+    "125": [
+      {
+        "num": 16,
+        "hanja": "俊傑",
+        "reading": "준걸"
+      },
+      {
+        "num": 17,
+        "hanja": "吏房",
+        "reading": "이방"
+      },
+      {
+        "num": 18,
+        "hanja": "履歷",
+        "reading": "이력"
+      },
+      {
+        "num": 19,
+        "hanja": "閑暇",
+        "reading": "한가"
+      },
+      {
+        "num": 20,
+        "hanja": "班常",
+        "reading": "반상"
+      },
+      {
+        "num": 21,
+        "hanja": "版權",
+        "reading": "판권"
+      },
+      {
+        "num": 22,
+        "hanja": "反抗",
+        "reading": "반항"
+      },
+      {
+        "num": 23,
+        "hanja": "歎息",
+        "reading": "탄식"
+      },
+      {
+        "num": 24,
+        "hanja": "規範",
+        "reading": "규범"
+      },
+      {
+        "num": 25,
+        "hanja": "施設",
+        "reading": "시설"
+      },
+      {
+        "num": 26,
+        "hanja": "停刊",
+        "reading": "정간"
+      },
+      {
+        "num": 27,
+        "hanja": "酒量",
+        "reading": "주량"
+      },
+      {
+        "num": 28,
+        "hanja": "謹弔",
+        "reading": "근조"
+      },
+      {
+        "num": 29,
+        "hanja": "評論",
+        "reading": "평론"
+      },
+      {
+        "num": 30,
+        "hanja": "鳥嶺",
+        "reading": "조령"
+      },
+      {
+        "num": 31,
+        "hanja": "聖賢",
+        "reading": "성현"
+      },
+      {
+        "num": 32,
+        "hanja": "亨通",
+        "reading": "형통"
+      }
+    ],
+    "126": [
+      {
+        "num": 16,
+        "hanja": "測量",
+        "reading": "측량"
+      },
+      {
+        "num": 17,
+        "hanja": "思慮",
+        "reading": "사려"
+      },
+      {
+        "num": 18,
+        "hanja": "莫逆",
+        "reading": "막역"
+      },
+      {
+        "num": 19,
+        "hanja": "干拓",
+        "reading": "간척"
+      },
+      {
+        "num": 20,
+        "hanja": "關聯",
+        "reading": "관련"
+      },
+      {
+        "num": 21,
+        "hanja": "座席",
+        "reading": "좌석"
+      },
+      {
+        "num": 22,
+        "hanja": "超脫",
+        "reading": "초탈"
+      },
+      {
+        "num": 23,
+        "hanja": "混雜",
+        "reading": "혼잡"
+      },
+      {
+        "num": 24,
+        "hanja": "抗拒",
+        "reading": "항거"
+      },
+      {
+        "num": 25,
+        "hanja": "弘益",
+        "reading": "홍익"
+      },
+      {
+        "num": 26,
+        "hanja": "求償",
+        "reading": "구상"
+      },
+      {
+        "num": 27,
+        "hanja": "彼岸",
+        "reading": "피안"
+      },
+      {
+        "num": 28,
+        "hanja": "繁榮",
+        "reading": "번영"
+      },
+      {
+        "num": 29,
+        "hanja": "梅實",
+        "reading": "매실"
+      },
+      {
+        "num": 30,
+        "hanja": "祕策",
+        "reading": "비책"
+      },
+      {
+        "num": 31,
+        "hanja": "改憲",
+        "reading": "개헌"
+      },
+      {
+        "num": 32,
+        "hanja": "提唱",
+        "reading": "제창"
+      }
     ]
   },
   "준3급": {
@@ -2524,6 +2698,180 @@
         "hanja": "皇帝",
         "reading": "황제"
       }
+    ],
+    "125": [
+      {
+        "num": 51,
+        "hanja": "一掃",
+        "reading": "일소"
+      },
+      {
+        "num": 52,
+        "hanja": "犯罪",
+        "reading": "범죄"
+      },
+      {
+        "num": 53,
+        "hanja": "吸收",
+        "reading": "흡수"
+      },
+      {
+        "num": 54,
+        "hanja": "便覽",
+        "reading": "편람"
+      },
+      {
+        "num": 55,
+        "hanja": "露店商",
+        "reading": "노점상"
+      },
+      {
+        "num": 56,
+        "hanja": "準則",
+        "reading": "준칙"
+      },
+      {
+        "num": 57,
+        "hanja": "忍苦",
+        "reading": "인고"
+      },
+      {
+        "num": 58,
+        "hanja": "災害",
+        "reading": "재해"
+      },
+      {
+        "num": 59,
+        "hanja": "在庫",
+        "reading": "재고"
+      },
+      {
+        "num": 60,
+        "hanja": "飛虎",
+        "reading": "비호"
+      },
+      {
+        "num": 61,
+        "hanja": "哀愁",
+        "reading": "애수"
+      },
+      {
+        "num": 62,
+        "hanja": "皮骨",
+        "reading": "피골"
+      },
+      {
+        "num": 63,
+        "hanja": "餘恨",
+        "reading": "여한"
+      },
+      {
+        "num": 64,
+        "hanja": "落點",
+        "reading": "낙점"
+      },
+      {
+        "num": 65,
+        "hanja": "脚色",
+        "reading": "각색"
+      },
+      {
+        "num": 66,
+        "hanja": "省略",
+        "reading": "생략"
+      },
+      {
+        "num": 67,
+        "hanja": "我執",
+        "reading": "아집"
+      }
+    ],
+    "126": [
+      {
+        "num": 51,
+        "hanja": "墨香",
+        "reading": "묵향"
+      },
+      {
+        "num": 52,
+        "hanja": "幼兒",
+        "reading": "유아"
+      },
+      {
+        "num": 53,
+        "hanja": "追加",
+        "reading": "추가"
+      },
+      {
+        "num": 54,
+        "hanja": "指導",
+        "reading": "지도"
+      },
+      {
+        "num": 55,
+        "hanja": "納涼",
+        "reading": "납량"
+      },
+      {
+        "num": 56,
+        "hanja": "童謠",
+        "reading": "동요"
+      },
+      {
+        "num": 57,
+        "hanja": "牧場",
+        "reading": "목장"
+      },
+      {
+        "num": 58,
+        "hanja": "必須",
+        "reading": "필수"
+      },
+      {
+        "num": 59,
+        "hanja": "極盡",
+        "reading": "극진"
+      },
+      {
+        "num": 60,
+        "hanja": "寶庫",
+        "reading": "보고"
+      },
+      {
+        "num": 61,
+        "hanja": "橋脚",
+        "reading": "교각"
+      },
+      {
+        "num": 62,
+        "hanja": "斷乎",
+        "reading": "단호"
+      },
+      {
+        "num": 63,
+        "hanja": "綠豆",
+        "reading": "녹두"
+      },
+      {
+        "num": 64,
+        "hanja": "省墓",
+        "reading": "성묘"
+      },
+      {
+        "num": 65,
+        "hanja": "賞狀",
+        "reading": "상장"
+      },
+      {
+        "num": 66,
+        "hanja": "配匹",
+        "reading": "배필"
+      },
+      {
+        "num": 67,
+        "hanja": "回覽",
+        "reading": "회람"
+      }
     ]
   },
   "4급": {
@@ -3743,6 +4091,180 @@
         "num": 67,
         "hanja": "鼻笑",
         "reading": "비소"
+      }
+    ],
+    "125": [
+      {
+        "num": 51,
+        "hanja": "過密",
+        "reading": "과밀"
+      },
+      {
+        "num": 52,
+        "hanja": "純益",
+        "reading": "순익"
+      },
+      {
+        "num": 53,
+        "hanja": "時針",
+        "reading": "시침"
+      },
+      {
+        "num": 54,
+        "hanja": "與野",
+        "reading": "여야"
+      },
+      {
+        "num": 55,
+        "hanja": "寒波",
+        "reading": "한파"
+      },
+      {
+        "num": 56,
+        "hanja": "親舊",
+        "reading": "친구"
+      },
+      {
+        "num": 57,
+        "hanja": "待遇",
+        "reading": "대우"
+      },
+      {
+        "num": 58,
+        "hanja": "禁止",
+        "reading": "금지"
+      },
+      {
+        "num": 59,
+        "hanja": "財貨",
+        "reading": "재화"
+      },
+      {
+        "num": 60,
+        "hanja": "舍屋",
+        "reading": "사옥"
+      },
+      {
+        "num": 61,
+        "hanja": "新種",
+        "reading": "신종"
+      },
+      {
+        "num": 62,
+        "hanja": "達成",
+        "reading": "달성"
+      },
+      {
+        "num": 63,
+        "hanja": "遺傳",
+        "reading": "유전"
+      },
+      {
+        "num": 64,
+        "hanja": "洗練",
+        "reading": "세련"
+      },
+      {
+        "num": 65,
+        "hanja": "感謝",
+        "reading": "감사"
+      },
+      {
+        "num": 66,
+        "hanja": "得意",
+        "reading": "득의"
+      },
+      {
+        "num": 67,
+        "hanja": "取材",
+        "reading": "취재"
+      }
+    ],
+    "126": [
+      {
+        "num": 51,
+        "hanja": "取得",
+        "reading": "취득"
+      },
+      {
+        "num": 52,
+        "hanja": "消燈",
+        "reading": "소등"
+      },
+      {
+        "num": 53,
+        "hanja": "蟲齒",
+        "reading": "충치"
+      },
+      {
+        "num": 54,
+        "hanja": "餘波",
+        "reading": "여파"
+      },
+      {
+        "num": 55,
+        "hanja": "變則",
+        "reading": "변칙"
+      },
+      {
+        "num": 56,
+        "hanja": "想念",
+        "reading": "상념"
+      },
+      {
+        "num": 57,
+        "hanja": "面接",
+        "reading": "면접"
+      },
+      {
+        "num": 58,
+        "hanja": "否認",
+        "reading": "부인"
+      },
+      {
+        "num": 59,
+        "hanja": "解散",
+        "reading": "해산"
+      },
+      {
+        "num": 60,
+        "hanja": "外部",
+        "reading": "외부"
+      },
+      {
+        "num": 61,
+        "hanja": "節約",
+        "reading": "절약"
+      },
+      {
+        "num": 62,
+        "hanja": "滿足",
+        "reading": "만족"
+      },
+      {
+        "num": 63,
+        "hanja": "逆說",
+        "reading": "역설"
+      },
+      {
+        "num": 64,
+        "hanja": "聽聞",
+        "reading": "청문"
+      },
+      {
+        "num": 65,
+        "hanja": "雄大",
+        "reading": "웅대"
+      },
+      {
+        "num": 66,
+        "hanja": "落葉",
+        "reading": "낙엽"
+      },
+      {
+        "num": 67,
+        "hanja": "移住",
+        "reading": "이주"
       }
     ]
   },
@@ -5050,6 +5572,180 @@
         "num": 67,
         "hanja": "決勝",
         "reading": "결승"
+      }
+    ],
+    "125": [
+      {
+        "num": 51,
+        "hanja": "勞動",
+        "reading": "노동"
+      },
+      {
+        "num": 52,
+        "hanja": "說敎",
+        "reading": "설교"
+      },
+      {
+        "num": 53,
+        "hanja": "使臣",
+        "reading": "사신"
+      },
+      {
+        "num": 54,
+        "hanja": "相國",
+        "reading": "상국"
+      },
+      {
+        "num": 55,
+        "hanja": "因習",
+        "reading": "인습"
+      },
+      {
+        "num": 56,
+        "hanja": "歷代",
+        "reading": "역대"
+      },
+      {
+        "num": 57,
+        "hanja": "暗號",
+        "reading": "암호"
+      },
+      {
+        "num": 58,
+        "hanja": "美觀",
+        "reading": "미관"
+      },
+      {
+        "num": 59,
+        "hanja": "賞金",
+        "reading": "상금"
+      },
+      {
+        "num": 60,
+        "hanja": "順序",
+        "reading": "순서"
+      },
+      {
+        "num": 61,
+        "hanja": "終戰",
+        "reading": "종전"
+      },
+      {
+        "num": 62,
+        "hanja": "養育",
+        "reading": "양육"
+      },
+      {
+        "num": 63,
+        "hanja": "充分",
+        "reading": "충분"
+      },
+      {
+        "num": 64,
+        "hanja": "姊妹",
+        "reading": "자매"
+      },
+      {
+        "num": 65,
+        "hanja": "鐵窓",
+        "reading": "철창"
+      },
+      {
+        "num": 66,
+        "hanja": "太極",
+        "reading": "태극"
+      },
+      {
+        "num": 67,
+        "hanja": "宿食",
+        "reading": "숙식"
+      }
+    ],
+    "126": [
+      {
+        "num": 51,
+        "hanja": "千億",
+        "reading": "천억"
+      },
+      {
+        "num": 52,
+        "hanja": "武士",
+        "reading": "무사"
+      },
+      {
+        "num": 53,
+        "hanja": "每回",
+        "reading": "매회"
+      },
+      {
+        "num": 54,
+        "hanja": "木材",
+        "reading": "목재"
+      },
+      {
+        "num": 55,
+        "hanja": "無關",
+        "reading": "무관"
+      },
+      {
+        "num": 56,
+        "hanja": "勝敗",
+        "reading": "승패"
+      },
+      {
+        "num": 57,
+        "hanja": "期間",
+        "reading": "기간"
+      },
+      {
+        "num": 58,
+        "hanja": "凶惡",
+        "reading": "흉악"
+      },
+      {
+        "num": 59,
+        "hanja": "賞品",
+        "reading": "상품"
+      },
+      {
+        "num": 60,
+        "hanja": "圖畫",
+        "reading": "도화"
+      },
+      {
+        "num": 61,
+        "hanja": "種族",
+        "reading": "종족"
+      },
+      {
+        "num": 62,
+        "hanja": "決算",
+        "reading": "결산"
+      },
+      {
+        "num": 63,
+        "hanja": "師弟",
+        "reading": "사제"
+      },
+      {
+        "num": 64,
+        "hanja": "特命",
+        "reading": "특명"
+      },
+      {
+        "num": 65,
+        "hanja": "充足",
+        "reading": "충족"
+      },
+      {
+        "num": 66,
+        "hanja": "黃金",
+        "reading": "황금"
+      },
+      {
+        "num": 67,
+        "hanja": "赤道",
+        "reading": "적도"
       }
     ]
   },
@@ -6583,6 +7279,210 @@
         "hanja": "綠色",
         "reading": "녹색"
       }
+    ],
+    "125": [
+      {
+        "num": 51,
+        "hanja": "藥水",
+        "reading": "약수"
+      },
+      {
+        "num": 52,
+        "hanja": "去年",
+        "reading": "거년"
+      },
+      {
+        "num": 53,
+        "hanja": "開門",
+        "reading": "개문"
+      },
+      {
+        "num": 54,
+        "hanja": "新聞",
+        "reading": "신문"
+      },
+      {
+        "num": 55,
+        "hanja": "意表",
+        "reading": "의표"
+      },
+      {
+        "num": 56,
+        "hanja": "魚肉",
+        "reading": "어육"
+      },
+      {
+        "num": 57,
+        "hanja": "漢陽",
+        "reading": "한양"
+      },
+      {
+        "num": 58,
+        "hanja": "共感",
+        "reading": "공감"
+      },
+      {
+        "num": 59,
+        "hanja": "萬無",
+        "reading": "만무"
+      },
+      {
+        "num": 60,
+        "hanja": "英才",
+        "reading": "영재"
+      },
+      {
+        "num": 61,
+        "hanja": "交友",
+        "reading": "교우"
+      },
+      {
+        "num": 62,
+        "hanja": "短刀",
+        "reading": "단도"
+      },
+      {
+        "num": 63,
+        "hanja": "血族",
+        "reading": "혈족"
+      },
+      {
+        "num": 64,
+        "hanja": "邑內",
+        "reading": "읍내"
+      },
+      {
+        "num": 65,
+        "hanja": "部下",
+        "reading": "부하"
+      },
+      {
+        "num": 66,
+        "hanja": "頭巾",
+        "reading": "두건"
+      },
+      {
+        "num": 67,
+        "hanja": "黃海",
+        "reading": "황해"
+      },
+      {
+        "num": 68,
+        "hanja": "放心",
+        "reading": "방심"
+      },
+      {
+        "num": 69,
+        "hanja": "世界",
+        "reading": "세계"
+      },
+      {
+        "num": 70,
+        "hanja": "晝間",
+        "reading": "주간"
+      }
+    ],
+    "126": [
+      {
+        "num": 51,
+        "hanja": "親近",
+        "reading": "친근"
+      },
+      {
+        "num": 52,
+        "hanja": "原理",
+        "reading": "원리"
+      },
+      {
+        "num": 53,
+        "hanja": "明白",
+        "reading": "명백"
+      },
+      {
+        "num": 54,
+        "hanja": "淸風",
+        "reading": "청풍"
+      },
+      {
+        "num": 55,
+        "hanja": "黃色",
+        "reading": "황색"
+      },
+      {
+        "num": 56,
+        "hanja": "平面",
+        "reading": "평면"
+      },
+      {
+        "num": 57,
+        "hanja": "多讀",
+        "reading": "다독"
+      },
+      {
+        "num": 58,
+        "hanja": "勝者",
+        "reading": "승자"
+      },
+      {
+        "num": 59,
+        "hanja": "全身",
+        "reading": "전신"
+      },
+      {
+        "num": 60,
+        "hanja": "光線",
+        "reading": "광선"
+      },
+      {
+        "num": 61,
+        "hanja": "等號",
+        "reading": "등호"
+      },
+      {
+        "num": 62,
+        "hanja": "靑綠",
+        "reading": "청록"
+      },
+      {
+        "num": 63,
+        "hanja": "無禮",
+        "reading": "무례"
+      },
+      {
+        "num": 64,
+        "hanja": "藥草",
+        "reading": "약초"
+      },
+      {
+        "num": 65,
+        "hanja": "魚貝",
+        "reading": "어패"
+      },
+      {
+        "num": 66,
+        "hanja": "根本",
+        "reading": "근본"
+      },
+      {
+        "num": 67,
+        "hanja": "每番",
+        "reading": "매번"
+      },
+      {
+        "num": 68,
+        "hanja": "長短",
+        "reading": "장단"
+      },
+      {
+        "num": 69,
+        "hanja": "話題",
+        "reading": "화제"
+      },
+      {
+        "num": 70,
+        "hanja": "當時",
+        "reading": "당시"
+      }
     ]
   },
   "준5급": {
@@ -8114,6 +9014,210 @@
         "num": 70,
         "hanja": "海女",
         "reading": "해녀"
+      }
+    ],
+    "125": [
+      {
+        "num": 51,
+        "hanja": "孝子",
+        "reading": "효자"
+      },
+      {
+        "num": 52,
+        "hanja": "方向",
+        "reading": "방향"
+      },
+      {
+        "num": 53,
+        "hanja": "大學",
+        "reading": "대학"
+      },
+      {
+        "num": 54,
+        "hanja": "世上",
+        "reading": "세상"
+      },
+      {
+        "num": 55,
+        "hanja": "有名",
+        "reading": "유명"
+      },
+      {
+        "num": 56,
+        "hanja": "國土",
+        "reading": "국토"
+      },
+      {
+        "num": 57,
+        "hanja": "每月",
+        "reading": "매월"
+      },
+      {
+        "num": 58,
+        "hanja": "目前",
+        "reading": "목전"
+      },
+      {
+        "num": 59,
+        "hanja": "草木",
+        "reading": "초목"
+      },
+      {
+        "num": 60,
+        "hanja": "下衣",
+        "reading": "하의"
+      },
+      {
+        "num": 61,
+        "hanja": "住民",
+        "reading": "주민"
+      },
+      {
+        "num": 62,
+        "hanja": "正午",
+        "reading": "정오"
+      },
+      {
+        "num": 63,
+        "hanja": "合一",
+        "reading": "합일"
+      },
+      {
+        "num": 64,
+        "hanja": "育林",
+        "reading": "육림"
+      },
+      {
+        "num": 65,
+        "hanja": "母女",
+        "reading": "모녀"
+      },
+      {
+        "num": 66,
+        "hanja": "馬車",
+        "reading": "마차"
+      },
+      {
+        "num": 67,
+        "hanja": "五里",
+        "reading": "오리"
+      },
+      {
+        "num": 68,
+        "hanja": "白羊",
+        "reading": "백양"
+      },
+      {
+        "num": 69,
+        "hanja": "靑色",
+        "reading": "청색"
+      },
+      {
+        "num": 70,
+        "hanja": "夫人",
+        "reading": "부인"
+      }
+    ],
+    "126": [
+      {
+        "num": 51,
+        "hanja": "家門",
+        "reading": "가문"
+      },
+      {
+        "num": 52,
+        "hanja": "孝心",
+        "reading": "효심"
+      },
+      {
+        "num": 53,
+        "hanja": "左右",
+        "reading": "좌우"
+      },
+      {
+        "num": 54,
+        "hanja": "正答",
+        "reading": "정답"
+      },
+      {
+        "num": 55,
+        "hanja": "平安",
+        "reading": "평안"
+      },
+      {
+        "num": 56,
+        "hanja": "牛羊",
+        "reading": "우양"
+      },
+      {
+        "num": 57,
+        "hanja": "兄弟",
+        "reading": "형제"
+      },
+      {
+        "num": 58,
+        "hanja": "電子",
+        "reading": "전자"
+      },
+      {
+        "num": 59,
+        "hanja": "玉石",
+        "reading": "옥석"
+      },
+      {
+        "num": 60,
+        "hanja": "江北",
+        "reading": "강북"
+      },
+      {
+        "num": 61,
+        "hanja": "生水",
+        "reading": "생수"
+      },
+      {
+        "num": 62,
+        "hanja": "今方",
+        "reading": "금방"
+      },
+      {
+        "num": 63,
+        "hanja": "八萬",
+        "reading": "팔만"
+      },
+      {
+        "num": 64,
+        "hanja": "世代",
+        "reading": "세대"
+      },
+      {
+        "num": 65,
+        "hanja": "口語",
+        "reading": "구어"
+      },
+      {
+        "num": 66,
+        "hanja": "道士",
+        "reading": "도사"
+      },
+      {
+        "num": 67,
+        "hanja": "本人",
+        "reading": "본인"
+      },
+      {
+        "num": 68,
+        "hanja": "三寸",
+        "reading": "삼촌"
+      },
+      {
+        "num": 69,
+        "hanja": "敎育",
+        "reading": "교육"
+      },
+      {
+        "num": 70,
+        "hanja": "姓名",
+        "reading": "성명"
       }
     ]
   }

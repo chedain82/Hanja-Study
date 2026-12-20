@@ -8790,5 +8790,1261 @@
         "answer": "선생"
       }
     ]
+  },
+  "125": {
+    "meaning_to_hanja": [
+      {
+        "no": 1,
+        "type": "meaning_to_hanja",
+        "question": "물",
+        "choices": [
+          "木",
+          "白",
+          "九",
+          "水"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 2,
+        "type": "meaning_to_hanja",
+        "question": "메",
+        "choices": [
+          "女",
+          "山",
+          "六",
+          "母"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 3,
+        "type": "meaning_to_hanja",
+        "question": "문",
+        "choices": [
+          "門",
+          "四",
+          "中",
+          "七"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 4,
+        "type": "meaning_to_hanja",
+        "question": "아들",
+        "choices": [
+          "三",
+          "十",
+          "子",
+          "小"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 5,
+        "type": "meaning_to_hanja",
+        "question": "아래",
+        "choices": [
+          "土",
+          "火",
+          "八",
+          "下"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 6,
+        "type": "meaning_to_hanja",
+        "question": "달",
+        "choices": [
+          "二",
+          "月",
+          "五",
+          "王"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 7,
+        "type": "meaning_to_hanja",
+        "question": "아버지",
+        "choices": [
+          "父",
+          "上",
+          "人",
+          "木"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 8,
+        "type": "meaning_to_hanja",
+        "question": "날",
+        "choices": [
+          "王",
+          "三",
+          "日",
+          "九"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 9,
+        "type": "meaning_to_hanja",
+        "question": "하나",
+        "choices": [
+          "四",
+          "白",
+          "八",
+          "一"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 10,
+        "type": "meaning_to_hanja",
+        "question": "입",
+        "choices": [
+          "月",
+          "口",
+          "十",
+          "白"
+        ],
+        "answer": 2
+      }
+    ],
+    "hanja_reading_choice": [
+      {
+        "no": 11,
+        "type": "hanja_reading_choice",
+        "sentence": "강아지는 냄새로 주[ 人 ]을 알아 봅니다.",
+        "hanja": "人",
+        "choices": [
+          "인",
+          "식",
+          "방",
+          "한"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 12,
+        "type": "hanja_reading_choice",
+        "sentence": "우리 집은 이 아파트의 [ 五 ]층에 있습니다.",
+        "hanja": "五",
+        "choices": [
+          "일",
+          "팔",
+          "칠",
+          "오"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 13,
+        "type": "hanja_reading_choice",
+        "sentence": "할머니께서는 내년에 [ 八 ]십 세 가 되십니다.",
+        "hanja": "八",
+        "choices": [
+          "삼",
+          "팔",
+          "오",
+          "사"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 14,
+        "type": "hanja_reading_choice",
+        "sentence": "이번 주 [ 木 ]요일에 옆 반과 야 구 시합을 합니다.",
+        "hanja": "木",
+        "choices": [
+          "목",
+          "월",
+          "화",
+          "토"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 15,
+        "type": "hanja_reading_choice",
+        "sentence": "많은 나라에서 [ 七 ]은 행운의 숫 자입니다.",
+        "hanja": "七",
+        "choices": [
+          "사",
+          "육",
+          "칠",
+          "팔"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 16,
+        "type": "hanja_reading_choice",
+        "sentence": "[ 九 ] 번 탁자에서 설렁탕을 주문 했다.",
+        "hanja": "九",
+        "choices": [
+          "나",
+          "라",
+          "삼",
+          "구"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 17,
+        "type": "hanja_reading_choice",
+        "sentence": "누나는 남[ 女 ] 공학 중학교에 다 니고 있습니다.",
+        "hanja": "女",
+        "choices": [
+          "녀",
+          "인",
+          "대",
+          "군"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 18,
+        "type": "hanja_reading_choice",
+        "sentence": "공[ 中 ]에서 줄타기를 하는 광대 를 보았습니다.",
+        "hanja": "中",
+        "choices": [
+          "자",
+          "중",
+          "선",
+          "기"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 19,
+        "type": "hanja_reading_choice",
+        "sentence": "반 대항 달리기에서 [ 二 ]등을 하 였습니다.",
+        "hanja": "二",
+        "choices": [
+          "칠",
+          "백",
+          "이",
+          "일"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 20,
+        "type": "hanja_reading_choice",
+        "sentence": "나는 1학년 [ 六 ]반입니다.",
+        "hanja": "六",
+        "choices": [
+          "이",
+          "오",
+          "구",
+          "육"
+        ],
+        "answer": 4
+      }
+    ],
+    "find_hanja_sentence1": [
+      {
+        "no": 21,
+        "type": "find_hanja_sentence",
+        "hint": "우리는 [ 아홉 ]시에 만나기로 약속 을 했습니다.",
+        "target": "아홉",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "九"
+      },
+      {
+        "no": 22,
+        "type": "find_hanja_sentence",
+        "hint": "단군신화에서 곰이 동굴에서 마늘 과 쑥을 먹으며 100일을 기다려 서 인간 [ 여자 ]인 웅녀로 변신했 다고 합니다.",
+        "target": "여자",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "女"
+      },
+      {
+        "no": 23,
+        "type": "find_hanja_sentence",
+        "hint": "방울토마토 [ 여섯 ] 개를 접시에 올려놓았습니다.",
+        "target": "여섯",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "六"
+      },
+      {
+        "no": 24,
+        "type": "find_hanja_sentence",
+        "hint": "시원한 [ 나무 ] 그늘 아래에서 책 을 읽었습니다.",
+        "target": "나무",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "木"
+      },
+      {
+        "no": 25,
+        "type": "find_hanja_sentence",
+        "hint": "탁자 위에는 장미 [ 다섯 ] 송이가 놓여 있었습니다.",
+        "target": "다섯",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "五"
+      },
+      {
+        "no": 26,
+        "type": "find_hanja_sentence",
+        "hint": "형은 저보다 나이가 [ 두 ] 살 더 많습니다.",
+        "target": "두",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "二"
+      },
+      {
+        "no": 27,
+        "type": "find_hanja_sentence",
+        "hint": "여러 [ 사람 ]의 의견을 모아 계획 을 세워 봅시다.",
+        "target": "사람",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "人"
+      },
+      {
+        "no": 28,
+        "type": "find_hanja_sentence",
+        "hint": "길 [ 가운데 ]에 차가 서 있었습니 다.",
+        "target": "가운데",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "中"
+      },
+      {
+        "no": 29,
+        "type": "find_hanja_sentence",
+        "hint": "[ 일곱 ] 빛깔의 무지개가 매우 아 름답습니다.",
+        "target": "일곱",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "七"
+      },
+      {
+        "no": 30,
+        "type": "find_hanja_sentence",
+        "hint": "[ 여덟 ]시가 되어서야 아버지께서 집에 돌아오셨습니다.",
+        "target": "여덟",
+        "choices": [
+          "五",
+          "中",
+          "六",
+          "八",
+          "人",
+          "七",
+          "二",
+          "九",
+          "女",
+          "木"
+        ],
+        "answer": "八"
+      }
+    ],
+    "huneum": [
+      {
+        "no": 31,
+        "type": "huneum",
+        "hanja": "母",
+        "answer": "어미 모"
+      },
+      {
+        "no": 32,
+        "type": "huneum",
+        "hanja": "火",
+        "answer": "불 화"
+      },
+      {
+        "no": 33,
+        "type": "huneum",
+        "hanja": "白",
+        "answer": "흰 백"
+      },
+      {
+        "no": 34,
+        "type": "huneum",
+        "hanja": "小",
+        "answer": "작을 소"
+      },
+      {
+        "no": 35,
+        "type": "huneum",
+        "hanja": "三",
+        "answer": "석 삼"
+      },
+      {
+        "no": 36,
+        "type": "huneum",
+        "hanja": "上",
+        "answer": "위 상"
+      },
+      {
+        "no": 37,
+        "type": "huneum",
+        "hanja": "四",
+        "answer": "넉 사"
+      },
+      {
+        "no": 38,
+        "type": "huneum",
+        "hanja": "十",
+        "answer": "열 십"
+      },
+      {
+        "no": 39,
+        "type": "huneum",
+        "hanja": "土",
+        "answer": "흙 토"
+      },
+      {
+        "no": 40,
+        "type": "huneum",
+        "hanja": "王",
+        "answer": "임금 왕"
+      }
+    ],
+    "reading": [
+      {
+        "no": 41,
+        "type": "reading",
+        "hanja": "水門",
+        "answer": "수문"
+      },
+      {
+        "no": 42,
+        "type": "reading",
+        "hanja": "下山",
+        "answer": "하산"
+      },
+      {
+        "no": 43,
+        "type": "reading",
+        "hanja": "父子",
+        "answer": "부자"
+      },
+      {
+        "no": 44,
+        "type": "reading",
+        "hanja": "日月",
+        "answer": "일월"
+      }
+    ],
+    "find_hanja_sentence2": [
+      {
+        "no": 45,
+        "type": "find_hanja_sentence",
+        "hint": "풀이나 꽃 등을 [ 植物 ]이라고 합 니다.",
+        "target": "植物",
+        "choices": [
+          "생활",
+          "식물",
+          "내용",
+          "공부",
+          "주의",
+          "학교"
+        ],
+        "answer": "식물"
+      },
+      {
+        "no": 46,
+        "type": "find_hanja_sentence",
+        "hint": "방학 중에도 규칙적인 [ 生活 ]을 해야 합니다.",
+        "target": "生活",
+        "choices": [
+          "생활",
+          "식물",
+          "내용",
+          "공부",
+          "주의",
+          "학교"
+        ],
+        "answer": "생활"
+      },
+      {
+        "no": 47,
+        "type": "find_hanja_sentence",
+        "hint": "바른 자세로 앉아서 [ 工夫 ]를 했 습니다.",
+        "target": "工夫",
+        "choices": [
+          "생활",
+          "식물",
+          "내용",
+          "공부",
+          "주의",
+          "학교"
+        ],
+        "answer": "공부"
+      },
+      {
+        "no": 48,
+        "type": "find_hanja_sentence",
+        "hint": "책을 읽고 [ 內容 ]을 정리해 보았 습니다.",
+        "target": "內容",
+        "choices": [
+          "생활",
+          "식물",
+          "내용",
+          "공부",
+          "주의",
+          "학교"
+        ],
+        "answer": "내용"
+      },
+      {
+        "no": 49,
+        "type": "find_hanja_sentence",
+        "hint": "물놀이를 할 때는 항상 [ 注意 ]해 야 합니다.",
+        "target": "注意",
+        "choices": [
+          "생활",
+          "식물",
+          "내용",
+          "공부",
+          "주의",
+          "학교"
+        ],
+        "answer": "주의"
+      },
+      {
+        "no": 50,
+        "type": "find_hanja_sentence",
+        "hint": "[ 學校 ]에서 돌아오자마자 숙제를 하였습니다.",
+        "target": "學校",
+        "choices": [
+          "생활",
+          "식물",
+          "내용",
+          "공부",
+          "주의",
+          "학교"
+        ],
+        "answer": "학교"
+      }
+    ]
+  },
+  "126": {
+    "meaning_to_hanja": [
+      {
+        "no": 1,
+        "type": "meaning_to_hanja",
+        "question": "사람",
+        "choices": [
+          "小",
+          "三",
+          "人",
+          "八"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 2,
+        "type": "meaning_to_hanja",
+        "question": "나무",
+        "choices": [
+          "木",
+          "五",
+          "下",
+          "天"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 3,
+        "type": "meaning_to_hanja",
+        "question": "넷",
+        "choices": [
+          "門",
+          "子",
+          "月",
+          "四"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 4,
+        "type": "meaning_to_hanja",
+        "question": "가운데",
+        "choices": [
+          "大",
+          "中",
+          "上",
+          "月"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 5,
+        "type": "meaning_to_hanja",
+        "question": "입",
+        "choices": [
+          "父",
+          "三",
+          "口",
+          "上"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 6,
+        "type": "meaning_to_hanja",
+        "question": "여자",
+        "choices": [
+          "女",
+          "中",
+          "山",
+          "一"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 7,
+        "type": "meaning_to_hanja",
+        "question": "열",
+        "choices": [
+          "水",
+          "十",
+          "白",
+          "四"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 8,
+        "type": "meaning_to_hanja",
+        "question": "불",
+        "choices": [
+          "六",
+          "五",
+          "九",
+          "火"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 9,
+        "type": "meaning_to_hanja",
+        "question": "작다",
+        "choices": [
+          "十",
+          "中",
+          "小",
+          "二"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 10,
+        "type": "meaning_to_hanja",
+        "question": "다섯",
+        "choices": [
+          "五",
+          "九",
+          "子",
+          "父"
+        ],
+        "answer": 1
+      }
+    ],
+    "hanja_reading_choice": [
+      {
+        "no": 11,
+        "type": "hanja_reading_choice",
+        "sentence": "[ 王 ]이 말을 타고 사냥을 나갔습 니다.",
+        "hanja": "王",
+        "choices": [
+          "공",
+          "군",
+          "토",
+          "왕"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 12,
+        "type": "hanja_reading_choice",
+        "sentence": "나는 1학년 [ 六 ]반입니다.",
+        "hanja": "六",
+        "choices": [
+          "팔",
+          "육",
+          "삼",
+          "칠"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 13,
+        "type": "hanja_reading_choice",
+        "sentence": "어버이날에 부[ 母 ]님께 카네이션 을 달아 드렸습니다.",
+        "hanja": "母",
+        "choices": [
+          "모",
+          "부",
+          "자",
+          "녀"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 14,
+        "type": "hanja_reading_choice",
+        "sentence": "[ 山 ]에 오르면 기분이 좋아집니다.",
+        "hanja": "山",
+        "choices": [
+          "절",
+          "눈",
+          "산",
+          "수"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 15,
+        "type": "hanja_reading_choice",
+        "sentence": "팔당댐의 수[ 門 ]을 열어 장마에 대비할 수 있었습니다.",
+        "hanja": "門",
+        "choices": [
+          "백",
+          "문",
+          "칠",
+          "산"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 16,
+        "type": "hanja_reading_choice",
+        "sentence": "할머니는 손[ 子 ]와 산책을 하고 있습니다.",
+        "hanja": "子",
+        "choices": [
+          "저",
+          "녀",
+          "구",
+          "자"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 17,
+        "type": "hanja_reading_choice",
+        "sentence": "누나는 한자 경시대회에서 [ 一 ] 등을 했습니다.",
+        "hanja": "一",
+        "choices": [
+          "이",
+          "일",
+          "삼",
+          "중"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 18,
+        "type": "hanja_reading_choice",
+        "sentence": "어제 내린 눈이 온 세[ 上 ]을 덮 었습니다.",
+        "hanja": "上",
+        "choices": [
+          "구",
+          "하",
+          "오",
+          "상"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 19,
+        "type": "hanja_reading_choice",
+        "sentence": "일주일은 [ 七 ]일입니다.",
+        "hanja": "七",
+        "choices": [
+          "력",
+          "서",
+          "칠",
+          "팔"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 20,
+        "type": "hanja_reading_choice",
+        "sentence": "나는 [ 白 ]설기 떡을 좋아합니다.",
+        "hanja": "白",
+        "choices": [
+          "백",
+          "월",
+          "일",
+          "중"
+        ],
+        "answer": 1
+      }
+    ],
+    "find_hanja_sentence1": [
+      {
+        "no": 21,
+        "type": "find_hanja_sentence",
+        "hint": "[ 어머니 ]는 은행에 근무하고 계십 니다.",
+        "target": "어머니",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "母"
+      },
+      {
+        "no": 22,
+        "type": "find_hanja_sentence",
+        "hint": "겨울방학에 우리 가족은 [ 산 ]으로 캠핑을 갈 계획입니다.",
+        "target": "산",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "山"
+      },
+      {
+        "no": 23,
+        "type": "find_hanja_sentence",
+        "hint": "어질러져 있던 책상 [ 위 ]를 정리 하고 숙제를 시작했습니다.",
+        "target": "위",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "上"
+      },
+      {
+        "no": 24,
+        "type": "find_hanja_sentence",
+        "hint": "이모는 [ 아들 ] 쌍둥이를 낳고 기 뻐하셨습니다.",
+        "target": "아들",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "子"
+      },
+      {
+        "no": 25,
+        "type": "find_hanja_sentence",
+        "hint": "우리집은 아파트 [ 일 ]층 입니다.",
+        "target": "일",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "一"
+      },
+      {
+        "no": 26,
+        "type": "find_hanja_sentence",
+        "hint": "사촌 동생의 나이는 [ 여섯 ] 살입 니다.",
+        "target": "여섯",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "六"
+      },
+      {
+        "no": 27,
+        "type": "find_hanja_sentence",
+        "hint": "무지개는 [ 일곱 ] 가지 빛깔을 가 지고 있습니다.",
+        "target": "일곱",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "七"
+      },
+      {
+        "no": 28,
+        "type": "find_hanja_sentence",
+        "hint": "내 생일에 [ 흰 ]눈이 펑펑 내렸으 면 좋겠습니다.",
+        "target": "흰",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "白"
+      },
+      {
+        "no": 29,
+        "type": "find_hanja_sentence",
+        "hint": "[ 임금 ]님은 가마를 타고 궁으로 돌아갔습니다",
+        "target": "임금",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "王"
+      },
+      {
+        "no": 30,
+        "type": "find_hanja_sentence",
+        "hint": "찬바람이 불어 방[ 문 ]을 서둘러 닫았습니다.",
+        "target": "문",
+        "choices": [
+          "門",
+          "母",
+          "六",
+          "山",
+          "王",
+          "白",
+          "子",
+          "一",
+          "上",
+          "七"
+        ],
+        "answer": "門"
+      }
+    ],
+    "huneum": [
+      {
+        "no": 31,
+        "type": "huneum",
+        "hanja": "月",
+        "answer": "달 월"
+      },
+      {
+        "no": 32,
+        "type": "huneum",
+        "hanja": "九",
+        "answer": "아홉 구"
+      },
+      {
+        "no": 33,
+        "type": "huneum",
+        "hanja": "日",
+        "answer": "날 일"
+      },
+      {
+        "no": 34,
+        "type": "huneum",
+        "hanja": "父",
+        "answer": "아버지 부"
+      },
+      {
+        "no": 35,
+        "type": "huneum",
+        "hanja": "三",
+        "answer": "석 삼"
+      },
+      {
+        "no": 36,
+        "type": "huneum",
+        "hanja": "八",
+        "answer": "여덟 팔"
+      },
+      {
+        "no": 37,
+        "type": "huneum",
+        "hanja": "下",
+        "answer": "아래 하"
+      },
+      {
+        "no": 38,
+        "type": "huneum",
+        "hanja": "二",
+        "answer": "두 이"
+      },
+      {
+        "no": 39,
+        "type": "huneum",
+        "hanja": "水",
+        "answer": "물 수"
+      },
+      {
+        "no": 40,
+        "type": "huneum",
+        "hanja": "土",
+        "answer": "흙 토"
+      }
+    ],
+    "reading": [
+      {
+        "no": 41,
+        "type": "reading",
+        "hanja": "人口",
+        "answer": "인구"
+      },
+      {
+        "no": 42,
+        "type": "reading",
+        "hanja": "四十",
+        "answer": "사십"
+      },
+      {
+        "no": 43,
+        "type": "reading",
+        "hanja": "火木",
+        "answer": "화목"
+      },
+      {
+        "no": 44,
+        "type": "reading",
+        "hanja": "中小",
+        "answer": "중소"
+      }
+    ],
+    "find_hanja_sentence2": [
+      {
+        "no": 45,
+        "type": "find_hanja_sentence",
+        "hint": "보고싶은 [ 親舊 ]에게 편지를 보 냈습니다.",
+        "target": "親舊",
+        "choices": [
+          "친구",
+          "의견",
+          "문장",
+          "사물",
+          "선생",
+          "공부"
+        ],
+        "answer": "친구"
+      },
+      {
+        "no": 46,
+        "type": "find_hanja_sentence",
+        "hint": "한자 [ 工夫 ]는 하면 할수록 재 미있습니다.",
+        "target": "工夫",
+        "choices": [
+          "친구",
+          "의견",
+          "문장",
+          "사물",
+          "선생",
+          "공부"
+        ],
+        "answer": "공부"
+      },
+      {
+        "no": 47,
+        "type": "find_hanja_sentence",
+        "hint": "우리 주변의 물건들을 [ 事物 ]이 라고 합니다.",
+        "target": "事物",
+        "choices": [
+          "친구",
+          "의견",
+          "문장",
+          "사물",
+          "선생",
+          "공부"
+        ],
+        "answer": "사물"
+      },
+      {
+        "no": 48,
+        "type": "find_hanja_sentence",
+        "hint": "그 [ 文章 ]을 정리해서 공책에 옮겨 적었습니다.",
+        "target": "文章",
+        "choices": [
+          "친구",
+          "의견",
+          "문장",
+          "사물",
+          "선생",
+          "공부"
+        ],
+        "answer": "문장"
+      },
+      {
+        "no": 49,
+        "type": "find_hanja_sentence",
+        "hint": "어머니는 동생의 [ 意見 ]을 존중 해주십니다.",
+        "target": "意見",
+        "choices": [
+          "친구",
+          "의견",
+          "문장",
+          "사물",
+          "선생",
+          "공부"
+        ],
+        "answer": "의견"
+      },
+      {
+        "no": 50,
+        "type": "find_hanja_sentence",
+        "hint": "[ 先生 ]님께서는 미소로 아침인 사를 해주셨습니다.",
+        "target": "先生",
+        "choices": [
+          "친구",
+          "의견",
+          "문장",
+          "사물",
+          "선생",
+          "공부"
+        ],
+        "answer": "선생"
+      }
+    ]
   }
 }

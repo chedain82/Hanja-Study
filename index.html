@@ -3213,7 +3213,7 @@ const HG_Sound = (() => {
         <span class="sm-icon">📝</span>
         <div class="sm-body">
           <div class="sm-title">기출단어 학습</div>
-          <div class="sm-sub">준5급~3급 · 110~124회 기출</div>
+          <div class="sm-sub">준5급~3급 · 110~126회 기출</div>
         </div>
         <span class="sm-arrow">›</span>
       </button>
@@ -8380,6 +8380,17 @@ async function selectExamGrade(grade, btn, gridId) {
   let pdfs = [];
   if (window._fbListExamPdfs) {
     pdfs = await window._fbListExamPdfs(grade);
+  }
+  const examFile = EX_LEVEL_FILES[grade];
+  if (examFile) {
+    const code = examFile.slice('hanja_exam_'.length, -'.json'.length);
+    const latest = [126, 125].filter(round =>
+      !pdfs.some(pdf => new RegExp('(^|[^0-9])' + round + '(?![0-9])').test(pdf.name))
+    ).map(round => ({
+      name: '한자_' + grade + '_' + round + '회.pdf',
+      url: 'exam-pdfs/' + code + round + '.pdf'
+    }));
+    pdfs = latest.concat(pdfs);
   }
   renderExamPdfCards(grid, gridId, pdfs, grade);
 }

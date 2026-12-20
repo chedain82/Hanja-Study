@@ -13899,5 +13899,2027 @@
         "answer": "老"
       }
     ]
+  },
+  "125": {
+    "objective1": [
+      {
+        "no": 1,
+        "type": "hanja_choice",
+        "question": "金",
+        "choices": [
+          "今",
+          "植",
+          "海",
+          "心"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 2,
+        "type": "hanja_choice",
+        "question": "時",
+        "choices": [
+          "足",
+          "八",
+          "火",
+          "市"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 3,
+        "type": "hanja_choice",
+        "question": "漢",
+        "choices": [
+          "校",
+          "韓",
+          "軍",
+          "場"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 4,
+        "type": "hanja_choice",
+        "question": "南",
+        "choices": [
+          "記",
+          "草",
+          "男",
+          "平"
+        ],
+        "answer": 3
+      }
+    ],
+    "hanja_meaning": [
+      {
+        "no": 5,
+        "type": "hanja_meaning",
+        "question": "立",
+        "choices": [
+          "서다",
+          "웃다",
+          "치다",
+          "쓰다"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 6,
+        "type": "hanja_meaning",
+        "question": "文",
+        "choices": [
+          "동물",
+          "고생",
+          "언어",
+          "글월"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 7,
+        "type": "hanja_meaning",
+        "question": "川",
+        "choices": [
+          "발",
+          "혀",
+          "내",
+          "너"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 8,
+        "type": "hanja_meaning",
+        "question": "北",
+        "choices": [
+          "북녘",
+          "남녘",
+          "동녘",
+          "서녘"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 9,
+        "type": "hanja_meaning",
+        "question": "工",
+        "choices": [
+          "달력",
+          "장인",
+          "마을",
+          "종이"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 10,
+        "type": "hanja_meaning",
+        "question": "百",
+        "choices": [
+          "일만",
+          "일천",
+          "일상",
+          "일백"
+        ],
+        "answer": 4
+      }
+    ],
+    "objective2": [
+      {
+        "no": 11,
+        "type": "hanja_choice",
+        "question": "敎",
+        "choices": [
+          "女",
+          "午",
+          "學",
+          "羊"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 12,
+        "type": "hanja_choice",
+        "question": "問",
+        "choices": [
+          "面",
+          "手",
+          "巾",
+          "答"
+        ],
+        "answer": 4
+      }
+    ],
+    "related_hanja": [
+      {
+        "no": 13,
+        "type": "related_hanja",
+        "hint": "눈 코 입",
+        "choices": [
+          "面",
+          "方",
+          "木",
+          "民"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 14,
+        "type": "related_hanja",
+        "hint": "어린이날 일요일 설날",
+        "choices": [
+          "上",
+          "草",
+          "名",
+          "休"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 15,
+        "type": "related_hanja",
+        "hint": "영어 중국어 일어",
+        "choices": [
+          "有",
+          "電",
+          "語",
+          "每"
+        ],
+        "answer": 3
+      }
+    ],
+    "reading_choice": [
+      {
+        "no": 16,
+        "type": "reading_choice",
+        "question": "歷史",
+        "choices": [
+          "강사",
+          "역사",
+          "수사",
+          "전사"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 17,
+        "type": "reading_choice",
+        "question": "國寶",
+        "choices": [
+          "국자",
+          "국제",
+          "국보",
+          "국민"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 18,
+        "type": "reading_choice",
+        "question": "都市",
+        "choices": [
+          "도시",
+          "곡식",
+          "소재",
+          "은행"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 19,
+        "type": "reading_choice",
+        "question": "年表",
+        "choices": [
+          "전학",
+          "절차",
+          "공정",
+          "연표"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 20,
+        "type": "reading_choice",
+        "question": "禮節",
+        "choices": [
+          "사실",
+          "국어",
+          "예절",
+          "친구"
+        ],
+        "answer": 3
+      }
+    ],
+    "word_meaning_choice": [
+      {
+        "no": 21,
+        "type": "word_meaning_choice",
+        "question": "家族",
+        "choices": [
+          "주로 부부를 중심으로 한, 친족 관계에 있는 사람들의 집단.",
+          "타고난 성품이나 소질.",
+          "이익을 얻을 목적으로 자금을 댐.",
+          "여러 조리 과정을 거쳐 음식을 만듦."
+        ],
+        "answer": 1
+      },
+      {
+        "no": 22,
+        "type": "word_meaning_choice",
+        "question": "對照",
+        "choices": [
+          "광선으로 밝게 비춤.",
+          "둘 이상인 대상의 내용을 맞대어 같고 다름 을 검토함.",
+          "의견이나 처지, 속성 따위가 서로 모순됨.",
+          "서로 얼굴을 마주 보고 대함."
+        ],
+        "answer": 2
+      },
+      {
+        "no": 23,
+        "type": "word_meaning_choice",
+        "question": "和音",
+        "choices": [
+          "나라에서 지정하여 법률로 보호하는 문화재.",
+          "지도 등을 실물보다 작게 줄여 그릴 때, 그 축소한 정도.",
+          "원칙과 신념을 굽히지 아니하고 끝까지 지켜 나가는 꿋꿋한 의지.",
+          "높이가 다른 둘 이상의 음이 함께 울릴 때 어 울리는 소리."
+        ],
+        "answer": 4
+      },
+      {
+        "no": 24,
+        "type": "word_meaning_choice",
+        "question": "支出",
+        "choices": [
+          "사물 그대로의 현상을 주의 깊게 살펴봄.",
+          "인간 사회가 거쳐 온 변천의 모습.",
+          "어떤 목적을 위하여 돈이나 물건을 치러줌.",
+          "머릿속으로 그려서 생각함."
+        ],
+        "answer": 3
+      },
+      {
+        "no": 25,
+        "type": "word_meaning_choice",
+        "question": "實踐",
+        "choices": [
+          "글을 뛰어나게 잘 짓는 사람.",
+          "생각한 바를 실제로 행함.",
+          "함께 도우며 살아나감.",
+          "둘 이상이 같이 일을 꾀함."
+        ],
+        "answer": 2
+      }
+    ],
+    "fill_in_word": [
+      {
+        "no": 26,
+        "type": "fill_in_word",
+        "context": "[    ] 시설물은 깨끗이 이용해야 한다.",
+        "choices": [
+          "公共",
+          "電池",
+          "便紙",
+          "經濟"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 27,
+        "type": "fill_in_word",
+        "context": "하구에 모래가 [      ]되었다.",
+        "choices": [
+          "偏見",
+          "所得",
+          "讓步",
+          "堆積"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 28,
+        "type": "fill_in_word",
+        "context": "우리나라 [     ]를 보면서 각 지방의 특산물 을 알아보았다.",
+        "choices": [
+          "農村",
+          "秩序",
+          "地圖",
+          "素材"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 29,
+        "type": "fill_in_word",
+        "context": "주말에 친구들과 야구를 하기로 [      ]했다.",
+        "choices": [
+          "俗談",
+          "約束",
+          "資料",
+          "記事"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 30,
+        "type": "fill_in_word",
+        "context": "하루의 일을 [     ]하며 잠이 들었다.",
+        "choices": [
+          "觀察",
+          "幸福",
+          "感想",
+          "反省"
+        ],
+        "answer": 4
+      }
+    ],
+    "huneum": [
+      {
+        "no": 31,
+        "type": "huneum",
+        "hanja": "邑",
+        "answer": "고을 읍"
+      },
+      {
+        "no": 32,
+        "type": "huneum",
+        "hanja": "己",
+        "answer": "몸 기"
+      },
+      {
+        "no": 33,
+        "type": "huneum",
+        "hanja": "代",
+        "answer": "대신할 대"
+      },
+      {
+        "no": 34,
+        "type": "huneum",
+        "hanja": "道",
+        "answer": "길 도"
+      },
+      {
+        "no": 35,
+        "type": "huneum",
+        "hanja": "洞",
+        "answer": "골 동"
+      },
+      {
+        "no": 36,
+        "type": "huneum",
+        "hanja": "來",
+        "answer": "올 래"
+      },
+      {
+        "no": 37,
+        "type": "huneum",
+        "hanja": "老",
+        "answer": "늙을 로"
+      },
+      {
+        "no": 38,
+        "type": "huneum",
+        "hanja": "長",
+        "answer": "긴 장"
+      },
+      {
+        "no": 39,
+        "type": "huneum",
+        "hanja": "士",
+        "answer": "선비 사"
+      },
+      {
+        "no": 40,
+        "type": "huneum",
+        "hanja": "姓",
+        "answer": "성씨 성"
+      }
+    ],
+    "bookfind": [
+      {
+        "no": 41,
+        "type": "find_hanja",
+        "hint": "구슬     옥",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "玉"
+      },
+      {
+        "no": 42,
+        "type": "find_hanja",
+        "hint": "수건     건",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "巾"
+      },
+      {
+        "no": 43,
+        "type": "find_hanja",
+        "hint": "글자     자",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "字"
+      },
+      {
+        "no": 44,
+        "type": "find_hanja",
+        "hint": "들      입",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "入"
+      },
+      {
+        "no": 45,
+        "type": "find_hanja",
+        "hint": "한가지    동",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "同"
+      },
+      {
+        "no": 46,
+        "type": "find_hanja",
+        "hint": "바깥     외",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "外"
+      },
+      {
+        "no": 47,
+        "type": "find_hanja",
+        "hint": "주인     주",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "主"
+      },
+      {
+        "no": 48,
+        "type": "find_hanja",
+        "hint": "하늘     천",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "天"
+      },
+      {
+        "no": 49,
+        "type": "find_hanja",
+        "hint": "동녘     동",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "東"
+      },
+      {
+        "no": 50,
+        "type": "find_hanja",
+        "hint": "적을     소",
+        "choices": [
+          "少",
+          "同",
+          "天",
+          "巾",
+          "主",
+          "入",
+          "外",
+          "東",
+          "字",
+          "玉"
+        ],
+        "answer": "少"
+      }
+    ],
+    "reading1": [
+      {
+        "no": 51,
+        "type": "reading",
+        "hanja": "孝子",
+        "answer": "효자"
+      },
+      {
+        "no": 52,
+        "type": "reading",
+        "hanja": "方向",
+        "answer": "방향"
+      },
+      {
+        "no": 53,
+        "type": "reading",
+        "hanja": "大學",
+        "answer": "대학"
+      },
+      {
+        "no": 54,
+        "type": "reading",
+        "hanja": "世上",
+        "answer": "세상"
+      },
+      {
+        "no": 55,
+        "type": "reading",
+        "hanja": "有名",
+        "answer": "유명"
+      },
+      {
+        "no": 56,
+        "type": "reading",
+        "hanja": "國土",
+        "answer": "국토"
+      },
+      {
+        "no": 57,
+        "type": "reading",
+        "hanja": "每月",
+        "answer": "매월"
+      },
+      {
+        "no": 58,
+        "type": "reading",
+        "hanja": "目前",
+        "answer": "목전"
+      },
+      {
+        "no": 59,
+        "type": "reading",
+        "hanja": "草木",
+        "answer": "초목"
+      },
+      {
+        "no": 60,
+        "type": "reading",
+        "hanja": "下衣",
+        "answer": "하의"
+      },
+      {
+        "no": 61,
+        "type": "reading",
+        "hanja": "住民",
+        "answer": "주민"
+      },
+      {
+        "no": 62,
+        "type": "reading",
+        "hanja": "正午",
+        "answer": "정오"
+      },
+      {
+        "no": 63,
+        "type": "reading",
+        "hanja": "合一",
+        "answer": "합일"
+      },
+      {
+        "no": 64,
+        "type": "reading",
+        "hanja": "育林",
+        "answer": "육림"
+      },
+      {
+        "no": 65,
+        "type": "reading",
+        "hanja": "母女",
+        "answer": "모녀"
+      },
+      {
+        "no": 66,
+        "type": "reading",
+        "hanja": "馬車",
+        "answer": "마차"
+      },
+      {
+        "no": 67,
+        "type": "reading",
+        "hanja": "五里",
+        "answer": "오리"
+      },
+      {
+        "no": 68,
+        "type": "reading",
+        "hanja": "白羊",
+        "answer": "백양"
+      },
+      {
+        "no": 69,
+        "type": "reading",
+        "hanja": "靑色",
+        "answer": "청색"
+      },
+      {
+        "no": 70,
+        "type": "reading",
+        "hanja": "夫人",
+        "answer": "부인"
+      }
+    ],
+    "common1": [
+      {
+        "no": 71,
+        "type": "common_hanja_hint",
+        "pattern1": "校 ○",
+        "pattern2": "軍○",
+        "meaning1": "학교를 상징하는 노래.",
+        "meaning2": "군대의 사기를 북돋우기 위하여 부 르는 노래.",
+        "self_check": true,
+        "answer": "歌"
+      },
+      {
+        "no": 72,
+        "type": "common_hanja_hint",
+        "pattern1": "○ 場",
+        "pattern2": "○記",
+        "meaning1": "무대나 연단 따위에 나옴.",
+        "meaning2": "우편물 특수 취급의 하나.",
+        "self_check": true,
+        "answer": "登"
+      },
+      {
+        "no": 73,
+        "type": "common_hanja_hint",
+        "pattern1": "植 ○",
+        "pattern2": "海○",
+        "meaning1": "세포벽이 있고 엽록소가 있어 독립 영양으로 광합성을 하는 생물.",
+        "meaning2": "바다에서 나는 동식물을 이르는 말.",
+        "self_check": true,
+        "answer": "物"
+      },
+      {
+        "no": 74,
+        "type": "common_hanja_hint",
+        "pattern1": "○ 心",
+        "pattern2": "○全",
+        "meaning1": "모든 걱정을 떨쳐 버리고 마음을 편히 가짐.",
+        "meaning2": "위험이 생기거나 사고가 날 염려가 없음.",
+        "self_check": true,
+        "answer": "安"
+      },
+      {
+        "no": 75,
+        "type": "common_hanja_hint",
+        "pattern1": "○ 平",
+        "pattern2": "○足",
+        "meaning1": "마음에 들지 아니하여 못마땅하게 여김.",
+        "meaning2": "필요한 양이나 기준에 미치지 못해 충분하지 아니함.",
+        "self_check": true,
+        "answer": "不"
+      }
+    ],
+    "common2": [
+      {
+        "no": 76,
+        "type": "common_hanja_choice",
+        "question": "○ 口          間○       韓○",
+        "self_check": true,
+        "choices": [
+          "氣",
+          "先",
+          "孝",
+          "食",
+          "向"
+        ],
+        "answer": "食"
+      },
+      {
+        "no": 77,
+        "type": "common_hanja_choice",
+        "question": "○ 力          空○       生○",
+        "self_check": true,
+        "choices": [
+          "氣",
+          "先",
+          "孝",
+          "食",
+          "向"
+        ],
+        "answer": "氣"
+      },
+      {
+        "no": 78,
+        "type": "common_hanja_choice",
+        "question": "○ 祖          ○人       ○手",
+        "self_check": true,
+        "choices": [
+          "氣",
+          "先",
+          "孝",
+          "食",
+          "向"
+        ],
+        "answer": "先"
+      }
+    ],
+    "fix_hanja": [
+      {
+        "no": 79,
+        "type": "fix_hanja",
+        "sentence": "건널목을 건널 때는 左牛를 살펴보아야 한 다.",
+        "self_check": true,
+        "wrong_hanja": "牛",
+        "correct_hanja": "右",
+        "answer": "牛→ 右"
+      },
+      {
+        "no": 80,
+        "type": "fix_hanja",
+        "sentence": "큰 소리가 나자 사람들의 耳木이 그쪽으로 집중 되었다.",
+        "self_check": true,
+        "wrong_hanja": "木",
+        "correct_hanja": "目",
+        "answer": "木→ 目"
+      }
+    ],
+    "word_to_hanja": [
+      {
+        "no": 81,
+        "type": "word_to_hanja",
+        "sentence": "왕이 죽자 어린 아들이 [ 왕위 ]를 물려받았 다.",
+        "keyword": "왕위",
+        "self_check": true,
+        "answer": "王位"
+      },
+      {
+        "no": 82,
+        "type": "word_to_hanja",
+        "sentence": "스승의 가르침을 따르는 것이 [ 제자 ]의 도 리이다.",
+        "keyword": "제자",
+        "self_check": true,
+        "answer": "弟子"
+      },
+      {
+        "no": 83,
+        "type": "word_to_hanja",
+        "sentence": "이 식물은 [ 실내 ]에서도 잘 자란다.",
+        "keyword": "실내",
+        "self_check": true,
+        "answer": "室內"
+      }
+    ],
+    "reading2": [
+      {
+        "no": 84,
+        "type": "reading_in_sentence",
+        "sentence": "지도에는 [ 縮尺 ]과 방위가 표시되어 있다.",
+        "hanja": "縮尺",
+        "answer": "축척"
+      },
+      {
+        "no": 85,
+        "type": "reading_in_sentence",
+        "sentence": "[ 討論 ]을 통해 친구들의 다양한 생각을 알 수 있었다.",
+        "hanja": "討論",
+        "answer": "토론"
+      },
+      {
+        "no": 86,
+        "type": "reading_in_sentence",
+        "sentence": "[ 投票 ] 결과가 곧 발표될 예정이다.",
+        "hanja": "投票",
+        "answer": "투표"
+      },
+      {
+        "no": 87,
+        "type": "reading_in_sentence",
+        "sentence": "[ 販賣 ] 수익의 일부를 불우이웃돕기에 사 용한다.",
+        "hanja": "販賣",
+        "answer": "판매"
+      },
+      {
+        "no": 88,
+        "type": "reading_in_sentence",
+        "sentence": "고대 생물의 [ 化石 ]이 발굴되었다.",
+        "hanja": "化石",
+        "answer": "화석"
+      },
+      {
+        "no": 89,
+        "type": "reading_in_sentence",
+        "sentence": "신문에 실린 친구의 선행이 [ 話題 ]가 되었 다.",
+        "hanja": "話題",
+        "answer": "화제"
+      },
+      {
+        "no": 90,
+        "type": "reading_in_sentence",
+        "sentence": "다음에 이어질 이야기를 [ 想像 ]해 봅시다.",
+        "hanja": "想像",
+        "answer": "상상"
+      },
+      {
+        "no": 91,
+        "type": "reading_in_sentence",
+        "sentence": "방과후학교 수업으로 한자 과목을 [ 選擇 ] 하였다.",
+        "hanja": "選擇",
+        "answer": "선택"
+      },
+      {
+        "no": 92,
+        "type": "reading_in_sentence",
+        "sentence": "얼음이 녹자 [ 液體 ] 상태인 물이 되었다.",
+        "hanja": "液體",
+        "answer": "액체"
+      },
+      {
+        "no": 93,
+        "type": "reading_in_sentence",
+        "sentence": "여름을 생각하면 빙수가 [ 聯想 ]된다.",
+        "hanja": "聯想",
+        "answer": "연상"
+      },
+      {
+        "no": 94,
+        "type": "reading_in_sentence",
+        "sentence": "[ 流通 ] 단계가 많을수록 물건의 가격이 비 싸진다.",
+        "hanja": "流通",
+        "answer": "유통"
+      },
+      {
+        "no": 95,
+        "type": "reading_in_sentence",
+        "sentence": "부모님과 함께 [ 銀行 ]에 가서 통장을 만들 었다.",
+        "hanja": "銀行",
+        "answer": "은행"
+      },
+      {
+        "no": 96,
+        "type": "reading_in_sentence",
+        "sentence": "부여와 공주로 유적지 [ 踏査 ]을/를 다녀왔 다.",
+        "hanja": "踏査",
+        "answer": "답사"
+      },
+      {
+        "no": 97,
+        "type": "reading_in_sentence",
+        "sentence": "민속촌은 외국 [ 觀光客 ]들이 많이 찾는 곳 이다.",
+        "hanja": "觀光客",
+        "answer": "관광객"
+      },
+      {
+        "no": 98,
+        "type": "reading_in_sentence",
+        "sentence": "[ 帶分數 ]끼리의 덧셈 방법을 배웠다.",
+        "hanja": "帶分數",
+        "answer": "대분수"
+      }
+    ],
+    "idiom": [
+      {
+        "no": 99,
+        "type": "idiom",
+        "pattern": "萬 ○ 江 山                     (      )",
+        "reading_kr": "만고강산",
+        "explanation": "오랜 세월을 두고 변함이 없는 산천.",
+        "self_check": true,
+        "answer": "古"
+      },
+      {
+        "no": 100,
+        "type": "idiom",
+        "pattern": "不 ○ 可 知                    (      )",
+        "reading_kr": "불문가지",
+        "explanation": "묻지 아니하여도 알 수 있음.",
+        "self_check": true,
+        "answer": "問"
+      }
+    ]
+  },
+  "126": {
+    "objective1": [
+      {
+        "no": 1,
+        "type": "hanja_choice",
+        "question": "東",
+        "choices": [
+          "山",
+          "中",
+          "同",
+          "右"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 2,
+        "type": "hanja_choice",
+        "question": "目",
+        "choices": [
+          "安",
+          "門",
+          "木",
+          "白"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 3,
+        "type": "hanja_choice",
+        "question": "夫",
+        "choices": [
+          "西",
+          "父",
+          "女",
+          "羊"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 4,
+        "type": "hanja_choice",
+        "question": "字",
+        "choices": [
+          "自",
+          "日",
+          "心",
+          "弟"
+        ],
+        "answer": 1
+      }
+    ],
+    "hanja_meaning": [
+      {
+        "no": 5,
+        "type": "hanja_meaning",
+        "question": "室",
+        "choices": [
+          "집",
+          "마당",
+          "오다",
+          "눕다"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 6,
+        "type": "hanja_meaning",
+        "question": "外",
+        "choices": [
+          "저녁",
+          "안",
+          "점",
+          "바깥"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 7,
+        "type": "hanja_meaning",
+        "question": "有",
+        "choices": [
+          "잃다",
+          "있다",
+          "없다",
+          "주다"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 8,
+        "type": "hanja_meaning",
+        "question": "男",
+        "choices": [
+          "아내",
+          "칠판",
+          "달력",
+          "사내"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 9,
+        "type": "hanja_meaning",
+        "question": "植",
+        "choices": [
+          "파다",
+          "굽다",
+          "심다",
+          "빼다"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 10,
+        "type": "hanja_meaning",
+        "question": "主",
+        "choices": [
+          "구슬",
+          "주인",
+          "살다",
+          "등불"
+        ],
+        "answer": 2
+      }
+    ],
+    "objective2": [
+      {
+        "no": 11,
+        "type": "hanja_choice",
+        "question": "登",
+        "choices": [
+          "牛",
+          "正",
+          "家",
+          "下"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 12,
+        "type": "hanja_choice",
+        "question": "出",
+        "choices": [
+          "入",
+          "子",
+          "江",
+          "生"
+        ],
+        "answer": 1
+      }
+    ],
+    "related_hanja": [
+      {
+        "no": 13,
+        "type": "related_hanja",
+        "hint": "땅거미 어두움 노을",
+        "choices": [
+          "世",
+          "左",
+          "夕",
+          "八"
+        ],
+        "answer": 3
+      },
+      {
+        "no": 14,
+        "type": "related_hanja",
+        "hint": "택시 버스 수레",
+        "choices": [
+          "孝",
+          "水",
+          "兄",
+          "車"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 15,
+        "type": "related_hanja",
+        "hint": "라디오 보청기 이어폰",
+        "choices": [
+          "玉",
+          "耳",
+          "平",
+          "萬"
+        ],
+        "answer": 2
+      }
+    ],
+    "reading_choice": [
+      {
+        "no": 16,
+        "type": "reading_choice",
+        "question": "俗談",
+        "choices": [
+          "민담",
+          "속담",
+          "농담",
+          "덕담"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 17,
+        "type": "reading_choice",
+        "question": "資料",
+        "choices": [
+          "자산",
+          "재질",
+          "재료",
+          "자료"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 18,
+        "type": "reading_choice",
+        "question": "踏査",
+        "choices": [
+          "답사",
+          "탐사",
+          "검사",
+          "조사"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 19,
+        "type": "reading_choice",
+        "question": "公共",
+        "choices": [
+          "공동",
+          "사공",
+          "사동",
+          "공공"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 20,
+        "type": "reading_choice",
+        "question": "選擇",
+        "choices": [
+          "선발",
+          "선거",
+          "선택",
+          "선별"
+        ],
+        "answer": 3
+      }
+    ],
+    "word_meaning_choice": [
+      {
+        "no": 21,
+        "type": "word_meaning_choice",
+        "question": "農村",
+        "choices": [
+          "주민의 대부분이 농업에 종사하는 마을이나 지역.",
+          "어민들이 모여 사는 바닷가 마을.",
+          "일정한 지역의 정치ㆍ경제ㆍ문화의 중심이 되는, 사람이 많이 사는 지역.",
+          "광산을 끼고 이루어진 마을."
+        ],
+        "answer": 1
+      },
+      {
+        "no": 22,
+        "type": "word_meaning_choice",
+        "question": "素材",
+        "choices": [
+          "꾸밈이나 거짓이 없고 수수함.",
+          "본디부터 가지고 있는 성질.",
+          "건축이나 가구 따위에 쓰는, 나무로 된 재료.",
+          "어떤 것을 만드는 데 바탕이 되는 재료."
+        ],
+        "answer": 4
+      },
+      {
+        "no": 23,
+        "type": "word_meaning_choice",
+        "question": "堆積",
+        "choices": [
+          "뒤로 물러남.",
+          "어떤 사업이나 연구 따위에서 세운 공적.",
+          "많이 덮쳐져 쌓임. 또는 많이 덮쳐 쌓음.",
+          "하여 온 일의 결과로 얻은 실적."
+        ],
+        "answer": 3
+      },
+      {
+        "no": 24,
+        "type": "word_meaning_choice",
+        "question": "都市",
+        "choices": [
+          "외지고 으슥한 깊은 산속.",
+          "나라나 지역 따위의 구간을 가르는 경계.",
+          "여러 가지 상품을 사고파는 일정한 장소.",
+          "일정한 지역의 정치ㆍ경제ㆍ문화의 중심이 되는, 사람이 많이 사는 지역."
+        ],
+        "answer": 4
+      },
+      {
+        "no": 25,
+        "type": "word_meaning_choice",
+        "question": "年表",
+        "choices": [
+          "국가 기관에서 한 해 동안 쓰는 경비.",
+          "역사상 발생한 사건을 연대순으로 배열하여 적은 표.",
+          "해마다 바치는 조세.",
+          "일 년 동안에 받는 봉급의 총액."
+        ],
+        "answer": 2
+      }
+    ],
+    "fill_in_word": [
+      {
+        "no": 26,
+        "type": "fill_in_word",
+        "context": "나는 모든 사람들이 [       ]하기를 바란다.",
+        "choices": [
+          "主題",
+          "銀行",
+          "液體",
+          "幸福"
+        ],
+        "answer": 4
+      },
+      {
+        "no": 27,
+        "type": "fill_in_word",
+        "context": "고무찰흙을 이용해 [      ]의 모형을 만들었다.",
+        "choices": [
+          "地層",
+          "流通",
+          "實踐",
+          "販賣"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 28,
+        "type": "fill_in_word",
+        "context": "사람들은 자유로운 [         ] 활동을 통하여 돈을 번다.",
+        "choices": [
+          "偏見",
+          "經濟",
+          "縮尺",
+          "禮節"
+        ],
+        "answer": 2
+      },
+      {
+        "no": 29,
+        "type": "fill_in_word",
+        "context": "지도에서는 땅의 높낮이를 [         ]과/와 색 깔로 나타낸다.",
+        "choices": [
+          "等高線",
+          "觀光客",
+          "不導體",
+          "博覽會"
+        ],
+        "answer": 1
+      },
+      {
+        "no": 30,
+        "type": "fill_in_word",
+        "context": "물속에 들어가기 전에는 반드시 준비 [         ] 을/를 해야 합니다.",
+        "choices": [
+          "對照",
+          "歷史",
+          "體操",
+          "投票"
+        ],
+        "answer": 3
+      }
+    ],
+    "huneum": [
+      {
+        "no": 31,
+        "type": "huneum",
+        "hanja": "位",
+        "answer": "자리 위"
+      },
+      {
+        "no": 32,
+        "type": "huneum",
+        "hanja": "民",
+        "answer": "백성 민"
+      },
+      {
+        "no": 33,
+        "type": "huneum",
+        "hanja": "向",
+        "answer": "향할 향"
+      },
+      {
+        "no": 34,
+        "type": "huneum",
+        "hanja": "全",
+        "answer": "온전할 전"
+      },
+      {
+        "no": 35,
+        "type": "huneum",
+        "hanja": "末",
+        "answer": "끝 말"
+      },
+      {
+        "no": 36,
+        "type": "huneum",
+        "hanja": "少",
+        "answer": "적을 소"
+      },
+      {
+        "no": 37,
+        "type": "huneum",
+        "hanja": "休",
+        "answer": "쉴 휴"
+      },
+      {
+        "no": 38,
+        "type": "huneum",
+        "hanja": "南",
+        "answer": "남녘 남"
+      },
+      {
+        "no": 39,
+        "type": "huneum",
+        "hanja": "巾",
+        "answer": "수건 건"
+      },
+      {
+        "no": 40,
+        "type": "huneum",
+        "hanja": "古",
+        "answer": "예 고"
+      }
+    ],
+    "bookfind": [
+      {
+        "no": 41,
+        "type": "find_hanja",
+        "hint": "옷      의",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "衣"
+      },
+      {
+        "no": 42,
+        "type": "find_hanja",
+        "hint": "학교     교",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "校"
+      },
+      {
+        "no": 43,
+        "type": "find_hanja",
+        "hint": "나라이름 한",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "韓"
+      },
+      {
+        "no": 44,
+        "type": "find_hanja",
+        "hint": "배울     학",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "學"
+      },
+      {
+        "no": 45,
+        "type": "find_hanja",
+        "hint": "노래     가",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "歌"
+      },
+      {
+        "no": 46,
+        "type": "find_hanja",
+        "hint": "먹을     식",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "食"
+      },
+      {
+        "no": 47,
+        "type": "find_hanja",
+        "hint": "살      주",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "住"
+      },
+      {
+        "no": 48,
+        "type": "find_hanja",
+        "hint": "낯      면",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "面"
+      },
+      {
+        "no": 49,
+        "type": "find_hanja",
+        "hint": "매양     매",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "每"
+      },
+      {
+        "no": 50,
+        "type": "find_hanja",
+        "hint": "합할     합",
+        "choices": [
+          "住",
+          "每",
+          "學",
+          "校",
+          "食",
+          "韓",
+          "面",
+          "合",
+          "衣",
+          "歌"
+        ],
+        "answer": "合"
+      }
+    ],
+    "reading1": [
+      {
+        "no": 51,
+        "type": "reading",
+        "hanja": "家門",
+        "answer": "가문"
+      },
+      {
+        "no": 52,
+        "type": "reading",
+        "hanja": "孝心",
+        "answer": "효심"
+      },
+      {
+        "no": 53,
+        "type": "reading",
+        "hanja": "左右",
+        "answer": "좌우"
+      },
+      {
+        "no": 54,
+        "type": "reading",
+        "hanja": "正答",
+        "answer": "정답"
+      },
+      {
+        "no": 55,
+        "type": "reading",
+        "hanja": "平安",
+        "answer": "평안"
+      },
+      {
+        "no": 56,
+        "type": "reading",
+        "hanja": "牛羊",
+        "answer": "우양"
+      },
+      {
+        "no": 57,
+        "type": "reading",
+        "hanja": "兄弟",
+        "answer": "형제"
+      },
+      {
+        "no": 58,
+        "type": "reading",
+        "hanja": "電子",
+        "answer": "전자"
+      },
+      {
+        "no": 59,
+        "type": "reading",
+        "hanja": "玉石",
+        "answer": "옥석"
+      },
+      {
+        "no": 60,
+        "type": "reading",
+        "hanja": "江北",
+        "answer": "강북"
+      },
+      {
+        "no": 61,
+        "type": "reading",
+        "hanja": "生水",
+        "answer": "생수"
+      },
+      {
+        "no": 62,
+        "type": "reading",
+        "hanja": "今方",
+        "answer": "금방"
+      },
+      {
+        "no": 63,
+        "type": "reading",
+        "hanja": "八萬",
+        "answer": "팔만"
+      },
+      {
+        "no": 64,
+        "type": "reading",
+        "hanja": "世代",
+        "answer": "세대"
+      },
+      {
+        "no": 65,
+        "type": "reading",
+        "hanja": "口語",
+        "answer": "구어"
+      },
+      {
+        "no": 66,
+        "type": "reading",
+        "hanja": "道士",
+        "answer": "도사"
+      },
+      {
+        "no": 67,
+        "type": "reading",
+        "hanja": "本人",
+        "answer": "본인"
+      },
+      {
+        "no": 68,
+        "type": "reading",
+        "hanja": "三寸",
+        "answer": "삼촌"
+      },
+      {
+        "no": 69,
+        "type": "reading",
+        "hanja": "敎育",
+        "answer": "교육"
+      },
+      {
+        "no": 70,
+        "type": "reading",
+        "hanja": "姓名",
+        "answer": "성명"
+      }
+    ],
+    "common1": [
+      {
+        "no": 71,
+        "type": "common_hanja_hint",
+        "pattern1": "育 ○",
+        "pattern2": "山○",
+        "meaning1": "나무를 심거나 씨를 뿌려 인공적으 로 나무를 가꾸는 일.",
+        "meaning2": "산과 숲, 또는 산에 있는 숲.",
+        "self_check": true,
+        "answer": "林"
+      },
+      {
+        "no": 72,
+        "type": "common_hanja_hint",
+        "pattern1": "西 ○",
+        "pattern2": "○女",
+        "meaning1": "서쪽에 있는 바다.",
+        "meaning2": "바닷속에 들어가 해삼, 전복, 미역 따위를 따는 것을 직업으로 하는 여자.",
+        "self_check": true,
+        "answer": "海"
+      },
+      {
+        "no": 73,
+        "type": "common_hanja_hint",
+        "pattern1": "本 ○",
+        "pattern2": "○日",
+        "meaning1": "사물이나 사실이 전하여 내려온 그 처음.",
+        "meaning2": "오늘의 바로 다음 날.",
+        "self_check": true,
+        "answer": "來"
+      },
+      {
+        "no": 74,
+        "type": "common_hanja_hint",
+        "pattern1": "○ 中",
+        "pattern2": "○白",
+        "meaning1": "하늘과 땅 사이의 빈 곳.",
+        "meaning2": "종이나 책 따위에서 글씨나 그림이 없는 빈 곳.",
+        "self_check": true,
+        "answer": "空"
+      },
+      {
+        "no": 75,
+        "type": "common_hanja_hint",
+        "pattern1": "○ 木",
+        "pattern2": "○地",
+        "meaning1": "풀과 나무를 아울러 이르는 말.",
+        "meaning2": "풀이 나 있는 땅.",
+        "self_check": true,
+        "answer": "草"
+      }
+    ],
+    "common2": [
+      {
+        "no": 76,
+        "type": "common_hanja_choice",
+        "question": "○ 年       ○軍       ○色",
+        "self_check": true,
+        "choices": [
+          "敎",
+          "祖",
+          "靑",
+          "士",
+          "時"
+        ],
+        "answer": "靑"
+      },
+      {
+        "no": 77,
+        "type": "common_hanja_choice",
+        "question": "先 ○       ○母       ○上",
+        "self_check": true,
+        "choices": [
+          "敎",
+          "祖",
+          "靑",
+          "士",
+          "時"
+        ],
+        "answer": "祖"
+      },
+      {
+        "no": 78,
+        "type": "common_hanja_choice",
+        "question": "一 ○       同○       ○間",
+        "self_check": true,
+        "choices": [
+          "敎",
+          "祖",
+          "靑",
+          "士",
+          "時"
+        ],
+        "answer": "時"
+      }
+    ],
+    "fix_hanja": [
+      {
+        "no": 79,
+        "type": "fix_hanja",
+        "sentence": "오늘은 五前 수업만 하는 날입니다.",
+        "self_check": true,
+        "wrong_hanja": "五",
+        "correct_hanja": "午",
+        "answer": "五→午"
+      },
+      {
+        "no": 80,
+        "type": "fix_hanja",
+        "sentence": "우리 동네에 식품가공工長을 짓고 있다.",
+        "self_check": true,
+        "wrong_hanja": "長",
+        "correct_hanja": "場",
+        "answer": "長→場"
+      }
+    ],
+    "word_to_hanja": [
+      {
+        "no": 81,
+        "type": "word_to_hanja",
+        "sentence": "장이 서는 날에는 [ 읍내 ]에 사람들이 많이 모인다.",
+        "keyword": "읍내",
+        "self_check": true,
+        "answer": "邑內"
+      },
+      {
+        "no": 82,
+        "type": "word_to_hanja",
+        "sentence": "이 난로는 [ 화력 ]이 매우 세다.",
+        "keyword": "화력",
+        "self_check": true,
+        "answer": "火力"
+      },
+      {
+        "no": 83,
+        "type": "word_to_hanja",
+        "sentence": "[ 십분 ] 후에 수업이 시작된다.",
+        "keyword": "십분",
+        "self_check": true,
+        "answer": "十分"
+      }
+    ],
+    "reading2": [
+      {
+        "no": 84,
+        "type": "reading_in_sentence",
+        "sentence": "사람이 많이 모이는 곳일수록 [ 秩序 ]를 잘 지켜야 한다.",
+        "hanja": "秩序",
+        "answer": "질서"
+      },
+      {
+        "no": 85,
+        "type": "reading_in_sentence",
+        "sentence": "이 [ 博物館 ]은 휴일에만 일반 시민에게 개방된다.",
+        "hanja": "博物館",
+        "answer": "박물관"
+      },
+      {
+        "no": 86,
+        "type": "reading_in_sentence",
+        "sentence": "나는 연극을 보고 느낀 [ 感想 ]을 글로 적 었다.",
+        "hanja": "感想",
+        "answer": "감상"
+      },
+      {
+        "no": 87,
+        "type": "reading_in_sentence",
+        "sentence": "다양한 식물 종자의 개발과 보급은 농가 [ 所得 ] 향상에 도움을 줄 것이다.",
+        "hanja": "所得",
+        "answer": "소득"
+      },
+      {
+        "no": 88,
+        "type": "reading_in_sentence",
+        "sentence": "그녀는 [ 記事 ]를 쓰기 위해 매일 여기저기 로 취재를 나간다.",
+        "hanja": "記事",
+        "answer": "기사"
+      },
+      {
+        "no": 89,
+        "type": "reading_in_sentence",
+        "sentence": "여러 종류의 씨앗을 [ 觀察 ]하고 각각의 특 징들을 기록했다.",
+        "hanja": "觀察",
+        "answer": "관찰"
+      },
+      {
+        "no": 90,
+        "type": "reading_in_sentence",
+        "sentence": "좋은 [ 詩 ] 한 편이 깊은 감동을 주기도 한 다.",
+        "hanja": "詩",
+        "answer": "시"
+      },
+      {
+        "no": 91,
+        "type": "reading_in_sentence",
+        "sentence": "[ 預金 ]을 하기 위해 은행에 갔다.",
+        "hanja": "預金",
+        "answer": "예금"
+      },
+      {
+        "no": 92,
+        "type": "reading_in_sentence",
+        "sentence": "새로 발굴된 유물이 [ 國寶 ]로 지정되었다.",
+        "hanja": "國寶",
+        "answer": "국보"
+      },
+      {
+        "no": 93,
+        "type": "reading_in_sentence",
+        "sentence": "우리 고장의 [ 文化財 ]에는 어떤 것들이 있을까?",
+        "hanja": "文化財",
+        "answer": "문화재"
+      },
+      {
+        "no": 94,
+        "type": "reading_in_sentence",
+        "sentence": "[ 求愛行動 ]은 동물 종류마다 다르다.",
+        "hanja": "求愛行動",
+        "answer": "구애행동"
+      },
+      {
+        "no": 95,
+        "type": "reading_in_sentence",
+        "sentence": "하루의 일을 [ 反省 ]하며 잠이 들었다.",
+        "hanja": "反省",
+        "answer": "반성"
+      },
+      {
+        "no": 96,
+        "type": "reading_in_sentence",
+        "sentence": "양측이 서로 한 가지씩 [ 讓步 ]를 하면서 논란은 일단락되었다.",
+        "hanja": "讓步",
+        "answer": "양보"
+      },
+      {
+        "no": 97,
+        "type": "reading_in_sentence",
+        "sentence": "[ 音樂 ] 시간에 여러 악기들의 이름과 바른 연주법을 배웠다.",
+        "hanja": "音樂",
+        "answer": "음악"
+      },
+      {
+        "no": 98,
+        "type": "reading_in_sentence",
+        "sentence": "배달부들은 수취인의 집을 일일이 방문하여 [ 便紙 ]를 전달한다.",
+        "hanja": "便紙",
+        "answer": "편지"
+      }
+    ],
+    "idiom": [
+      {
+        "no": 99,
+        "type": "idiom",
+        "pattern": "走 ○ 看 山                      (     )",
+        "reading_kr": "주마간산",
+        "explanation": "말을 타고 달리며 산천을 구경 한다는 뜻으로, 자세히 살피지 아니하고 대충 대충 보고 지나감을 이름.",
+        "self_check": true,
+        "answer": "馬"
+      },
+      {
+        "no": 100,
+        "type": "idiom",
+        "pattern": "知 ○ 之 友                     (     )",
+        "reading_kr": "지기지우",
+        "explanation": "자기의 속마음을 참되게 알아주 는 친구.",
+        "self_check": true,
+        "answer": "己"
+      }
+    ]
   }
 }
